@@ -1,0 +1,54 @@
+/* Shared account chrome; each account page keeps its own panel layout. */
+.account-header__row,
+.report-header__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: min(var(--wrap), calc(100% - 48px));
+  margin: auto;
+}
+
+.account-brand,
+.report-brand,
+.reset-brand,
+.consent-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.account-brand,
+.report-brand {
+  color: #fff;
+}
+
+.reset-brand,
+.consent-brand {
+  color: var(--ink);
+}
+
+.account-brand i,
+.report-brand i,
+.reset-brand i,
+.consent-brand i {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--coral);
+  color: #fff;
+  font-style: normal;
+}
+
+.account-header a:not(.account-brand),
+.report-header__row > a:not(.report-brand) {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  text-underline-offset: 4px;
+}

@@ -1,0 +1,421 @@
+.report-page {
+  --paper: #f4f2ed;
+  --surface: #fffefa;
+  --surface-soft: #eeeee8;
+  --ink: #10213e;
+  --ink-soft: #42536d;
+  --navy: #071a35;
+  --teal: #167d78;
+  --teal-bright: #55c8bd;
+  --gold: #d8a740;
+  --coral: #c8401f;
+  --line: rgba(16, 33, 62, .14);
+  min-height: 100svh;
+  background: var(--paper);
+  color: var(--ink);
+}
+.report-header {
+  padding: 16px 0;
+  background: linear-gradient(120deg, #071a35 0%, #0d2c4d 100%);
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 6px 20px rgba(7, 26, 53, .12);
+}
+.report-main {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 56px 0 96px;
+}
+.report-kicker {
+  margin:0 0 12px;
+  color:var(--teal);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.08em
+}
+.report-title {
+  max-width:12ch;
+  margin:0;
+  color:var(--ink);
+  font:400 clamp(42px,6vw,70px)/.98 var(--serif);
+  letter-spacing:-.045em
+}
+#status {
+  max-width:62ch;
+  min-height:1.5em;
+  margin:18px 0 42px;
+  color:var(--ink-soft)
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px
+}
+.card {
+  min-width:0;
+  border:1px solid #d9e2ea;
+  border-radius:var(--radius-card);
+  padding:clamp(22px,3vw,32px);
+  background:#fff;
+  color:#10213f;
+  box-shadow:0 14px 34px rgba(7,26,53,.08)
+}
+.card h2 {
+  margin:0 0 18px;
+  color:#10213f;
+  font:400 clamp(26px,3vw,34px)/1.08 var(--serif);
+  letter-spacing:-.025em
+}
+.muted {
+  color:#40536d
+}
+.pill {
+  display:inline-flex;
+  align-items:center;
+  min-height:30px;
+  margin:0 7px 8px 0;
+  border:1px solid rgba(22,125,120,.25);
+  border-radius:999px;
+  padding:5px 11px;
+  background:#e4f1ed;
+  color:#145f5d;
+  font-size:12px;
+  font-weight:800
+}
+.bar {
+  height:7px;
+  overflow:hidden;
+  margin:7px 0 14px;
+  border-radius:999px;
+  background:#e6e8e5
+}
+.bar i {
+  display:block;
+  height:100%;
+  border-radius:inherit;
+  background:linear-gradient(90deg,var(--teal),var(--teal-bright))
+}
+.knowledge-row {
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+  font-size:14px
+}
+.knowledge-row:last-child {
+  border-bottom:0
+}
+.report-summary {
+  max-width:88ch;
+  margin:0 0 20px;
+  border:1px solid #d6e5df;
+  border-radius:var(--radius-card);
+  padding:clamp(22px,3vw,34px);
+  background:linear-gradient(120deg,#fff8e9 0%,#eef8f5 100%);
+  color:#10213f
+}
+.report-summary h2 {
+  max-width:24ch;
+  margin:16px 0 9px;
+  color:#10213f;
+  font:400 clamp(28px,4vw,42px)/1.08 var(--serif);
+  letter-spacing:-.025em
+}
+.report-summary p {
+  max-width:68ch;
+  margin:0;
+  color:#344862;
+  font-size:16px;
+  line-height:1.65
+}
+.report-eyebrow {
+  display:inline-flex;
+  border-radius:999px;
+  padding:7px 11px;
+  background:#d9eeea;
+  color:#145f5d;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.06em;
+  text-transform:uppercase
+}
+.workstyle-reading {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(20px,4vw,44px)
+}
+.workstyle-note {
+  border-top:1px solid #d9e2ea;
+  padding-top:16px
+}
+.workstyle-note h3 {
+  margin:0 0 9px;
+  color:#145f5d;
+  font-size:14px
+}
+.workstyle-note p {
+  margin:0 0 10px;
+  color:#10213f;
+  font-size:14px;
+  line-height:1.65
+}
+.workstyle-note p.muted {
+  color:#40536d
+}
+.profile-row {
+  padding:9px 0
+}
+.trait-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:12px;
+  color:var(--ink);
+  font-size:13px
+}
+.trait-heading span {
+  color:#40536d;
+  font-variant-numeric:tabular-nums;
+  font-size:12px;
+  font-weight:700
+}
+.data-note {
+  font-size:13px
+}
+.practice-list {
+  display:grid;
+  gap:10px;
+  margin:0;
+  padding-left:20px;
+  color:#10213f;
+  font-size:14px;
+  line-height:1.6
+}
+.practice-list li { color:#10213f; }
+.practice-list li::first-letter { color:inherit; }
+.practice-list li::marker {
+  color:#0e746d
+}
+.answer-list {
+  display:grid;
+  gap:12px
+}
+.answer-item {
+  border:1px solid var(--line);
+  border-left:4px solid #167d78;
+  border-radius:12px;
+  padding:16px 18px;
+  background:#f8fbf9
+}
+.answer-item.is-incorrect {
+  border-left-color:#b0442d;
+  background:#fff8f5
+}
+.answer-item p {
+  margin:8px 0 0;
+  color:var(--ink);
+  font-size:14px;
+  line-height:1.55
+}
+.answer-heading b {
+  color:#145f5d;
+  font-size:13px
+}
+.is-incorrect .answer-heading b,.answer-key {
+  color:#8d321f!important
+}
+.answer-response {
+  color:#40536d!important
+}
+.career {
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:20px;
+  padding:21px 0;
+  border-bottom:1px solid #d9e2ea
+}
+.career:last-child {
+  border-bottom:0
+}
+.career b {
+  display:block;
+  color:#10213f;
+  font-size:16px
+}
+.career p {
+  max-width:65ch;
+  margin:9px 0;
+  color:#40536d;
+  font-size:14px;
+  line-height:1.65
+}
+.career small {
+  display:block;
+  margin-top:5px;
+  color:#40536d;
+  font-size:12px;
+  line-height:1.5
+}
+.match {
+  flex:0 0 auto;
+  border-radius:999px;
+  padding:6px 10px;
+  background:#e4f1ed;
+  color:#0e6862;
+  font-size:12px;
+  font-weight:800;
+  white-space:nowrap
+}
+.email-consent {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  max-width:80ch;
+  margin:27px 0 18px;
+  color:var(--ink-soft);
+  font-size:14px;
+  line-height:1.55
+}
+.email-consent input {
+  width:18px;
+  height:18px;
+  flex:0 0 18px;
+  margin:3px 0 0;
+  accent-color:var(--teal)
+}
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px
+}
+.actions .button {
+  min-height:46px;
+  font-size:13px
+}
+.actions .button--secondary {
+  border-color:var(--line);
+  background:#eaf0f4;
+  color:var(--ink);
+  box-shadow:none
+}
+.actions .button--secondary:hover {
+  background:#dce6ec
+}
+.actions .button:disabled {
+  cursor:not-allowed;
+  opacity:.55;
+  transform:none;
+  box-shadow:none
+}
+#emailStatus {
+  min-height:1.5em;
+  margin:16px 0 0;
+  color:var(--ink-soft)
+}
+.report-note {
+  max-width:94ch;
+  margin:34px 0 0;
+  border-left:3px solid var(--gold);
+  padding:14px 16px;
+  background:#fff6df;
+  color:#66512a;
+  font-size:13px;
+  line-height:1.65
+}
+/* Report cards are light surfaces, so their labels must not inherit the
+   ivory text tokens used by the dark site theme. */
+.report-page .trait-heading,
+.report-page .trait-heading b {
+  color:#10213f
+}
+.report-page .trait-heading span {
+  color:#334963
+}
+.report-page .email-consent,
+.report-page #emailStatus {
+  color:#263b53
+}
+.report-page .actions .button--secondary {
+  border-color:#c6d1da;
+  background:#e8eef2;
+  color:#10213f;
+}
+.report-page .actions .button--secondary:hover {
+  background:#dce6ec;
+  color:#10213f;
+}
+.report-page .actions .primary:disabled,
+.report-page .actions .button--secondary:disabled {
+  border-color:#c6d1da;
+  background:#e3e9ec;
+  color:#35485e;
+  opacity:1;
+}
+/* Keep all copy inside the report's pale answer and roadmap panels readable. */
+.report-page .roadmap-section,
+.report-page .roadmap-section p,
+.report-page .roadmap-section li,
+.report-page .roadmap-section small,
+.report-page .roadmap-banner__eyebrow,
+.report-page .roadmap-college__pkg,
+.report-page .roadmap-disclaimer,
+.report-page .roadmap-extra,
+.report-page .answer-item p,
+.report-page .answer-item .answer-response,
+.report-page .answer-item .answer-key,
+.report-page .email-consent,
+.report-page #emailStatus {
+  color:#263b53;
+}
+.report-page .roadmap-banner__eyebrow,
+.report-page .roadmap-college__pkg { color:#145f5d; }
+.report-page .answer-item.is-incorrect .answer-key { color:#762714; }
+@media(max-width:720px) {
+  .report-main {
+  width:min(100% - 36px,1080px);
+  padding:52px 0 76px
+}
+.grid,.workstyle-reading {
+  grid-template-columns:1fr
+}
+.career {
+  flex-direction:column;
+  gap:10px
+}
+.match {
+  white-space:normal
+}
+.actions {
+  display:grid;
+  grid-template-columns:1fr
+}
+.actions .button {
+  width:100%
+}
+.report-summary {
+  padding:18px
+}
+.report-summary p {
+  font-size:15px
+}
+.answer-item {
+  padding:14px
+}
+
+}
+@media print {
+  .skip-link,.report-header,.actions,.email-consent,#emailStatus {
+  display:none!important
+}
+.report-main {
+  width:100%;
+  padding:0
+}
+.card {
+  break-inside:avoid;
+  box-shadow:none
+}
+.report-page {
+  background:#fff
+}
+
+}

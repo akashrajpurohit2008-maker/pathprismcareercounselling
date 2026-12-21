@@ -1,0 +1,1585 @@
+{
+  "version": "v4",
+  "durationEstimateMinutes": 20,
+  "count": 90,
+  "dimensions": [
+    "realistic",
+    "investigative",
+    "artistic",
+    "social",
+    "enterprising",
+    "conventional",
+    "empathy",
+    "teamwork",
+    "leadership",
+    "adaptability",
+    "timeManagement",
+    "confidence"
+  ],
+  "likertScale": [
+    "Strongly unlike me",
+    "A little unlike me",
+    "Not sure",
+    "A little like me",
+    "Strongly like me"
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I enjoy repairing, assembling, or improving practical things.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "realistic",
+      "weights": {
+        "realistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q02",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like finding patterns and explaining how things work.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "investigative",
+      "weights": {
+        "investigative": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q03",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I enjoy making original stories, images, music, or designs.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "artistic",
+      "weights": {
+        "artistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q04",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I find it meaningful to teach, support, or care for people.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "social",
+      "weights": {
+        "social": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q05",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like persuading people or bringing an idea to life.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "enterprising",
+      "weights": {
+        "enterprising": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q06",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I enjoy organising information and following a clear system.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "conventional",
+      "weights": {
+        "conventional": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q07",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I would choose a hands-on project over a discussion.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "realistic",
+      "weights": {
+        "realistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q08",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I am curious about why a result happened, not only what happened.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "investigative",
+      "weights": {
+        "investigative": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q09",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like having room to experiment with different ideas.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "artistic",
+      "weights": {
+        "artistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q10",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I notice when someone is left out and try to include them.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "social",
+      "weights": {
+        "social": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q11",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I enjoy taking initiative when a group is unsure what to do.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "enterprising",
+      "weights": {
+        "enterprising": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q12",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like checking details and keeping records accurate.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "conventional",
+      "weights": {
+        "conventional": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q13",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I would enjoy working with tools, equipment, or materials.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "realistic",
+      "weights": {
+        "realistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q14",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I enjoy puzzles that need careful reasoning.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "investigative",
+      "weights": {
+        "investigative": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q15",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like expressing my point of view in creative ways.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "artistic",
+      "weights": {
+        "artistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q46",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I dislike working with tools, machinery, or physical repairs.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "realistic",
+      "weights": {
+        "realistic": 1
+      },
+      "reverse": true
+    },
+    {
+      "id": "q47",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I would enjoy working with tools, equipment, plants, or materials.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "realistic",
+      "weights": {
+        "realistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q48",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I lose patience quickly when a problem requires deep research or analysis.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "investigative",
+      "weights": {
+        "investigative": 1
+      },
+      "reverse": true
+    },
+    {
+      "id": "q49",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like investigating a question before deciding what I think.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "investigative",
+      "weights": {
+        "investigative": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q50",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I prefer tasks with a single fixed answer rather than open-ended creative work.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "artistic",
+      "weights": {
+        "artistic": 1
+      },
+      "reverse": true
+    },
+    {
+      "id": "q51",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like work that lets me make something creative.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "artistic",
+      "weights": {
+        "artistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q52",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I feel drained when my work requires regularly counselling or helping people.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "social",
+      "weights": {
+        "social": 1
+      },
+      "reverse": true
+    },
+    {
+      "id": "q53",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I would enjoy work that involves listening to people’s needs.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "social",
+      "weights": {
+        "social": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q54",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like cooperating with others to help a group succeed.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "social",
+      "weights": {
+        "social": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q55",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I avoid roles where I have to pitch ideas, negotiate, or persuade others.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "enterprising",
+      "weights": {
+        "enterprising": 1
+      },
+      "reverse": true
+    },
+    {
+      "id": "q56",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I would like to organize a project from its first step to its finish.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "enterprising",
+      "weights": {
+        "enterprising": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q57",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I am comfortable taking responsibility for a group decision.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "enterprising",
+      "weights": {
+        "enterprising": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q58",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I find maintaining spreadsheets, logs, or detailed records tedious.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "conventional",
+      "weights": {
+        "conventional": 1
+      },
+      "reverse": true
+    },
+    {
+      "id": "q59",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I like checking records or figures for mistakes.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "conventional",
+      "weights": {
+        "conventional": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q60",
+      "section": "Interests",
+      "format": "likert",
+      "text": "I prefer work with clear steps and an organized system.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "conventional",
+      "weights": {
+        "conventional": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q16",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "A shopkeeper marks an item 25% above its ₹800 cost price and then offers a 20% discount on the marked price. What is the final selling price?",
+      "options": [
+        "₹760",
+        "₹800",
+        "₹840",
+        "₹850"
+      ],
+      "skill": "numerical"
+    },
+    {
+      "id": "q17",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "What comes next in the sequence: 4, 9, 19, 39, 79, __?",
+      "options": [
+        "119",
+        "149",
+        "159",
+        "169"
+      ],
+      "skill": "reasoning"
+    },
+    {
+      "id": "q18",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "Train A leaves Station X at 60 km/h. One hour later, Train B leaves Station X in the same direction at 80 km/h. How many hours after Train B starts will it catch Train A?",
+      "options": [
+        "2 hours",
+        "3 hours",
+        "3.5 hours",
+        "4 hours"
+      ],
+      "skill": "numerical"
+    },
+    {
+      "id": "q19",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "In the sentence “The committee’s pragmatic approach avoided costly delays,” what does “pragmatic” mean?",
+      "options": [
+        "Overly idealistic",
+        "Practical and realistic",
+        "Hasty and careless",
+        "Strictly traditional"
+      ],
+      "skill": "verbal"
+    },
+    {
+      "id": "q20",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "hard",
+      "text": "Statements: All algorithms are logical procedures. No logical procedure is arbitrary. Some software modules are arbitrary. Which conclusion MUST follow?",
+      "options": [
+        "No software module is an algorithm",
+        "Some software modules are not algorithms",
+        "All logical procedures are algorithms",
+        "Some algorithms are software modules"
+      ],
+      "skill": "reasoning"
+    },
+    {
+      "id": "q21",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "hard",
+      "text": "On an architectural blueprint with a scale of 1 cm : 4 m, a rectangular hall measures 3.5 cm by 2.5 cm. What is the actual floor area of the hall?",
+      "options": [
+        "35 m²",
+        "70 m²",
+        "140 m²",
+        "280 m²"
+      ],
+      "skill": "spatial"
+    },
+    {
+      "id": "q22",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "Choose the sentence that is grammatically and structurally correct.",
+      "options": [
+        "Neither the captain nor the players was ready for the sudden change.",
+        "Neither the captain nor the players were ready for the sudden change.",
+        "Neither the captain or the players were ready for the sudden change.",
+        "Neither the captain nor the players is ready for the sudden change."
+      ],
+      "skill": "verbal"
+    },
+    {
+      "id": "q23",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "A cube has its top face painted red, bottom face blue, and front face green. It is rolled forward (top toward you) by 90°, then rotated 90° clockwise when viewed from above. Which face is now on the right?",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Unpainted back face"
+      ],
+      "skill": "spatial"
+    },
+    {
+      "id": "q24",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "The average score of 15 students in a test is 72. When the highest score is excluded, the average of the remaining 14 students drops to 70. What was the highest score?",
+      "options": [
+        "96",
+        "98",
+        "100",
+        "102"
+      ],
+      "skill": "numerical"
+    },
+    {
+      "id": "q25",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "Five friends—P, Q, R, S, and T—sit in a row facing north. R sits immediately to the left of Q. P sits at one end, and T sits between P and R. Who sits in the middle?",
+      "options": [
+        "P",
+        "R",
+        "T",
+        "Q"
+      ],
+      "skill": "reasoning"
+    },
+    {
+      "id": "q26",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "A solid 3 × 3 × 3 cube is painted on all six outer faces and then cut into 27 smaller 1 × 1 × 1 unit cubes. How many of the unit cubes have paint on EXACTLY two faces?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "16"
+      ],
+      "skill": "spatial"
+    },
+    {
+      "id": "q27",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "hard",
+      "text": "Pipe A can fill a tank in 12 hours and Pipe B can fill it in 18 hours. Both are opened together, but Pipe A is closed after 4 hours. How many additional hours will Pipe B take to fill the remaining tank?",
+      "options": [
+        "6 hours",
+        "8 hours",
+        "9 hours",
+        "10 hours"
+      ],
+      "skill": "numerical"
+    },
+    {
+      "id": "q76",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "hard",
+      "text": "In a certain code, SYSTEM is written as TZTUFN and MATRIX is written as NBUSJY. How is VECTOR written in that code?",
+      "options": [
+        "WFDUPS",
+        "WFDUPR",
+        "UFBSNQ",
+        "WECUPS"
+      ],
+      "skill": "reasoning"
+    },
+    {
+      "id": "q77",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "hard",
+      "text": "What comes next in the series: 2, 6, 15, 31, 56, __?",
+      "options": [
+        "81",
+        "88",
+        "92",
+        "96"
+      ],
+      "skill": "reasoning"
+    },
+    {
+      "id": "q78",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "hard",
+      "text": "In a school of 600 students, 55% study Mathematics, 45% study Economics, and 20% study neither. How many students study BOTH Mathematics and Economics?",
+      "options": [
+        "90",
+        "120",
+        "150",
+        "180"
+      ],
+      "skill": "numerical"
+    },
+    {
+      "id": "q79",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "Select the word that best completes the analogy: MITIGATE : SEVERITY :: CORROBORATE : __?",
+      "options": [
+        "Doubt",
+        "Evidence",
+        "Confusion",
+        "Delay"
+      ],
+      "skill": "verbal"
+    },
+    {
+      "id": "q80",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "Which word is closest in meaning to “ephemeral”?",
+      "options": [
+        "Short-lived",
+        "Essential",
+        "Widespread",
+        "Transparent"
+      ],
+      "skill": "verbal"
+    },
+    {
+      "id": "q81",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "hard",
+      "text": "Choose the clearest, most concise revision: “Due to the fact that the sensor readings were inconsistent, the team postponed launching the prototype.”",
+      "options": [
+        "Because the sensor readings were inconsistent, the team postponed launching the prototype.",
+        "Owing to the fact of inconsistent sensor readings, launching the prototype was postponed by the team.",
+        "The sensor readings being inconsistent was the reason why the team postponed launching the prototype.",
+        "Because of the fact that sensor readings were inconsistent, the prototype launch was postponed."
+      ],
+      "skill": "verbal"
+    },
+    {
+      "id": "q82",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "hard",
+      "text": "A cross-shaped net of 6 squares has 4 squares in a vertical column (numbered 1 to 4 from top to bottom) and 1 square attached on either side of square 2 (left = 5, right = 6). When folded into a cube, which square lies directly opposite square 2?",
+      "options": [
+        "Square 1",
+        "Square 3",
+        "Square 4",
+        "Square 6"
+      ],
+      "skill": "spatial"
+    },
+    {
+      "id": "q83",
+      "section": "Aptitude",
+      "format": "single_choice",
+      "difficulty": "medium",
+      "text": "A drone flies 8 km north, turns right and flies 6 km east, then turns right again and flies 16 km south. How far is it in a straight line from its starting point?",
+      "options": [
+        "10 km",
+        "12 km",
+        "14 km",
+        "24 km"
+      ],
+      "skill": "spatial"
+    },
+    {
+      "id": "q28",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I stay calm when plans change unexpectedly.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "adaptability",
+      "weights": {
+        "adaptability": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q29",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I can explain an idea clearly to someone new.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "confidence",
+      "weights": {
+        "confidence": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q30",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I make space for others to share their views.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "teamwork",
+      "weights": {
+        "teamwork": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q31",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I can keep working toward a long-term goal.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "timeManagement",
+      "weights": {
+        "timeManagement": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q32",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I am comfortable asking questions when I do not understand.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "confidence",
+      "weights": {
+        "confidence": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q33",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I try to understand how a decision affects other people.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "empathy",
+      "weights": {
+        "empathy": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q34",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I prefer to avoid group work whenever possible.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "teamwork",
+      "weights": {
+        "teamwork": 1
+      },
+      "reverse": true
+    },
+    {
+      "id": "q35",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I can change my approach when something is not working.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "adaptability",
+      "weights": {
+        "adaptability": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q36",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I plan my work so I can meet important deadlines.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "timeManagement",
+      "weights": {
+        "timeManagement": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q37",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I find it difficult to speak up even when I have a useful idea.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "confidence",
+      "weights": {
+        "confidence": 1
+      },
+      "reverse": true
+    },
+    {
+      "id": "q38",
+      "section": "Skills scenarios",
+      "format": "scenario",
+      "text": "A teammate has not shared their part of a group project. What is a helpful first step?",
+      "options": [
+        "Check in and agree on a clear next step",
+        "Do their part without telling them",
+        "Blame them in the group chat",
+        "Leave the project unfinished"
+      ],
+      "dimension": "teamwork",
+      "weights": {
+        "teamwork": 1
+      },
+      "optionScores": [
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "q39",
+      "section": "Skills scenarios",
+      "format": "scenario",
+      "text": "You have several tasks due this week. What would help you manage them?",
+      "options": [
+        "List them and plan when to start",
+        "Wait until the day before",
+        "Work on whichever seems easiest each time",
+        "Avoid thinking about deadlines"
+      ],
+      "dimension": "timeManagement",
+      "weights": {
+        "timeManagement": 1
+      },
+      "optionScores": [
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "q40",
+      "section": "Skills scenarios",
+      "format": "scenario",
+      "text": "Someone in your group disagrees with your idea. What would you do?",
+      "options": [
+        "Ask about their reasons and compare ideas",
+        "Stop listening",
+        "Insist your idea is best",
+        "Let someone else decide without discussion"
+      ],
+      "dimension": "teamwork",
+      "weights": {
+        "teamwork": 1
+      },
+      "optionScores": [
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "q41",
+      "section": "Skills scenarios",
+      "format": "scenario",
+      "text": "Your first attempt at a task does not work. What is a useful response?",
+      "options": [
+        "Review what happened and try a different approach",
+        "Give up immediately",
+        "Hide the result",
+        "Repeat the same steps without checking"
+      ],
+      "dimension": "adaptability",
+      "weights": {
+        "adaptability": 1
+      },
+      "optionScores": [
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "q42",
+      "section": "Skills scenarios",
+      "format": "scenario",
+      "text": "A friend seems worried before a presentation. What might help?",
+      "options": [
+        "Ask if they want to talk or practise together",
+        "Tell them their worry is silly",
+        "Share their worry with others",
+        "Ignore them"
+      ],
+      "dimension": "empathy",
+      "weights": {
+        "empathy": 1
+      },
+      "optionScores": [
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "q43",
+      "section": "Values & goals",
+      "format": "preference",
+      "text": "What would make you feel proud of your future work?",
+      "options": [
+        "Solving a challenging problem",
+        "Helping someone grow",
+        "Making something original",
+        "Building a reliable service",
+        "Contributing to my community"
+      ],
+      "group": "values"
+    },
+    {
+      "id": "q44",
+      "section": "Values & goals",
+      "format": "preference",
+      "text": "Which matters most when choosing a future course?",
+      "options": [
+        "Curiosity and learning",
+        "Helping people",
+        "Creativity",
+        "Stability",
+        "Independence"
+      ],
+      "group": "values"
+    },
+    {
+      "id": "q61",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I notice when someone may need support, even if they do not ask.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "empathy",
+      "weights": {
+        "empathy": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q62",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I try to understand both sides when people disagree.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "empathy",
+      "weights": {
+        "empathy": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q63",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I listen carefully before offering advice.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "empathy",
+      "weights": {
+        "empathy": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q64",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I share tasks fairly and keep teammates informed.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "teamwork",
+      "weights": {
+        "teamwork": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q65",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I help a group agree on a goal when nobody starts.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "leadership",
+      "weights": {
+        "leadership": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q66",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I can make a plan and help a group follow it.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "leadership",
+      "weights": {
+        "leadership": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q67",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "When a group is stuck, I suggest a useful next step.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "leadership",
+      "weights": {
+        "leadership": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q68",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I am willing to take responsibility for a group task.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "leadership",
+      "weights": {
+        "leadership": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q69",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I encourage others while making space for their ideas.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "leadership",
+      "weights": {
+        "leadership": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q70",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I can adjust when instructions or priorities change.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "adaptability",
+      "weights": {
+        "adaptability": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q71",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I can use feedback to try a different approach.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "adaptability",
+      "weights": {
+        "adaptability": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q72",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I break a large assignment into smaller steps.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "timeManagement",
+      "weights": {
+        "timeManagement": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q73",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I check my progress so I can meet important deadlines.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "timeManagement",
+      "weights": {
+        "timeManagement": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q74",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I can share a useful idea even when others disagree.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "confidence",
+      "weights": {
+        "confidence": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q75",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I am willing to try a new activity while I am still learning.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "confidence",
+      "weights": {
+        "confidence": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q45",
+      "section": "Values & goals",
+      "format": "preference",
+      "text": "Which goal feels most meaningful right now?",
+      "options": [
+        "Become skilled in a subject",
+        "Support my community",
+        "Create useful ideas",
+        "Lead a project",
+        "Explore different options"
+      ],
+      "group": "values"
+    },
+    {
+      "id": "q84",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I enjoy learning how everyday devices or systems work.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "realistic",
+      "weights": {
+        "realistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q85",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I like checking evidence before settling on an explanation.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "investigative",
+      "weights": {
+        "investigative": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q86",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I enjoy finding an original way to present an idea.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "artistic",
+      "weights": {
+        "artistic": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q87",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I like explaining a topic when someone is learning it.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "social",
+      "weights": {
+        "social": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q88",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I enjoy persuading a group to consider a practical idea.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "enterprising",
+      "weights": {
+        "enterprising": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q89",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I like keeping information organised so it is easy to find.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "conventional",
+      "weights": {
+        "conventional": 1
+      },
+      "reverse": false
+    },
+    {
+      "id": "q90",
+      "section": "Personality & work style",
+      "format": "likert",
+      "text": "I take initiative to coordinate a shared task when the group needs direction.",
+      "options": [
+        "Strongly unlike me",
+        "A little unlike me",
+        "Not sure",
+        "A little like me",
+        "Strongly like me"
+      ],
+      "dimension": "leadership",
+      "weights": {
+        "leadership": 1
+      },
+      "reverse": false
+    }
+  ],
+  "knowledgeSkills": [
+    "reasoning",
+    "numerical",
+    "verbal",
+    "spatial"
+  ],
+  "preferenceGroups": [
+    "values"
+  ]
+}
