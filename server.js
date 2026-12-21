@@ -581,7 +581,8 @@ app.use((error, req, res, next) => {
 cleanupExpiredTokens();
 const cleanupTimer = setInterval(cleanupExpiredTokens, 60 * 60 * 1000);
 cleanupTimer.unref();
-const server = app.listen(PORT, () => console.log(`PathPrism API listening at ${APP_URL}`));
+const HOST = process.env.HOST || '0.0.0.0';
+const server = app.listen(PORT, HOST, () => console.log(`PathPrism API listening at ${APP_URL} (${HOST}:${PORT})`));
 server.on('error', error => {
   if (error.code === 'EADDRINUSE') {
     console.error(`Port ${PORT} is already in use. PathPrism may already be running at ${APP_URL}; reuse that server or stop it before starting another copy.`);
