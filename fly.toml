@@ -7,9 +7,10 @@ app = 'pathprismcareercounselling'
 primary_region = 'iad'
 
 [env]
-  DB_PATH = "/data/pathprism.sqlite" 
+  DB_PATH = '/data/pathprism.sqlite'
 
 [build]
+
 [[mounts]]
   source = 'data'
   destination = '/data'
