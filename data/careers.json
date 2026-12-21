@@ -1,0 +1,2219 @@
+{
+  "version": "v3",
+  "fields": [
+    {
+      "id": "engineering-tech",
+      "name": "Engineering & Tech"
+    },
+    {
+      "id": "medical-healthcare",
+      "name": "Medical & Healthcare"
+    },
+    {
+      "id": "commerce-finance",
+      "name": "Commerce & Finance"
+    },
+    {
+      "id": "pure-sciences-research",
+      "name": "Pure Sciences & Research"
+    },
+    {
+      "id": "arts-humanities",
+      "name": "Arts & Humanities"
+    },
+    {
+      "id": "law",
+      "name": "Law"
+    },
+    {
+      "id": "design-creative",
+      "name": "Design & Creative"
+    },
+    {
+      "id": "defence-government-services",
+      "name": "Defence & Government Services"
+    },
+    {
+      "id": "vocational-skill-courses",
+      "name": "Vocational & Skill Courses"
+    }
+  ],
+  "dimensions": [
+    "realistic",
+    "investigative",
+    "artistic",
+    "social",
+    "enterprising",
+    "conventional",
+    "reasoning",
+    "numerical",
+    "verbal",
+    "spatial",
+    "empathy",
+    "teamwork",
+    "leadership",
+    "adaptability",
+    "timeManagement",
+    "confidence",
+    "values"
+  ],
+  "careers": [
+    {
+      "id": "career-1",
+      "title": "Software developer",
+      "field": "Engineering & Tech",
+      "profile": {
+        "realistic": 62,
+        "investigative": 90,
+        "artistic": 48,
+        "social": 35,
+        "enterprising": 42,
+        "conventional": 68
+      },
+      "subjects": [
+        "Mathematics",
+        "Computer Science / Informatics Practices",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with Mathematics (PCM for B.Tech; Mathematics/CS often accepted for BCA/B.Sc CS); verify with the official institution.",
+      "exams": "JEE Main, state CETs, CUET-UG, or institute-specific entrance tests. Verify officially.",
+      "courses": [
+        "B.Tech / B.E. in Computer Science or IT",
+        "BCA / B.Sc. Computer Science",
+        "Polytechnic Diploma in Computer Engineering"
+      ],
+      "nextSteps": [
+        "Build a small web or Python project and share it with a mentor",
+        "Practise algorithmic problem-solving and check JEE/CUET syllabi"
+      ],
+      "riasecCode": "ICR",
+      "aptitudeProfile": {
+        "numerical": 80,
+        "reasoning": 90,
+        "verbal": 60,
+        "spatial": 75
+      }
+    },
+    {
+      "id": "career-2",
+      "title": "Civil engineer",
+      "field": "Engineering & Tech",
+      "profile": {
+        "realistic": 88,
+        "investigative": 72,
+        "artistic": 42,
+        "social": 40,
+        "enterprising": 54,
+        "conventional": 64
+      },
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry, and Mathematics (PCM); verify minimum aggregate with the official institution.",
+      "exams": "JEE Main, JEE Advanced, state engineering CETs, or diploma lateral entry. Verify officially.",
+      "courses": [
+        "B.Tech / B.E. in Civil Engineering",
+        "Diploma in Civil Engineering"
+      ],
+      "nextSteps": [
+        "Explore scale drawings, bridge/structure models, or basic CAD tools",
+        "Review official JoSAA or state counselling eligibility rules"
+      ],
+      "riasecCode": "RIC",
+      "aptitudeProfile": {
+        "numerical": 82,
+        "reasoning": 78,
+        "verbal": 55,
+        "spatial": 92
+      }
+    },
+    {
+      "id": "career-3",
+      "title": "Data analyst",
+      "field": "Engineering & Tech",
+      "profile": {
+        "realistic": 46,
+        "investigative": 88,
+        "artistic": 38,
+        "social": 42,
+        "enterprising": 52,
+        "conventional": 82
+      },
+      "subjects": [
+        "Mathematics / Applied Mathematics",
+        "Statistics / Economics",
+        "Computer Science"
+      ],
+      "eligibility": "Class 12 with Mathematics or Statistics for most quantitative degrees; verify with the official institution.",
+      "exams": "CUET-UG, JEE Main, ISI/CMI or university-specific entrance tests. Verify officially.",
+      "courses": [
+        "B.Sc. in Data Science / Statistics / Mathematics",
+        "B.Tech in Data Science & AI",
+        "BCA / B.Com (Analytics)"
+      ],
+      "nextSteps": [
+        "Analyse a public dataset using spreadsheets or Python",
+        "Practise interpreting charts, averages, and probability"
+      ],
+      "riasecCode": "ICE",
+      "aptitudeProfile": {
+        "numerical": 92,
+        "reasoning": 88,
+        "verbal": 68,
+        "spatial": 62
+      }
+    },
+    {
+      "id": "career-4",
+      "title": "Cybersecurity analyst",
+      "field": "Engineering & Tech",
+      "profile": {
+        "realistic": 68,
+        "investigative": 92,
+        "artistic": 32,
+        "social": 36,
+        "enterprising": 46,
+        "conventional": 76
+      },
+      "subjects": [
+        "Mathematics",
+        "Computer Science",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with Mathematics (PCM for B.Tech; CS/Maths for BCA/B.Sc); verify with the official institution.",
+      "exams": "JEE Main, state CETs, CUET-UG, or university entrance tests. Verify officially.",
+      "courses": [
+        "B.Tech in Cybersecurity / Computer Science",
+        "BCA / B.Sc. in Cyber Forensics & Information Security"
+      ],
+      "nextSteps": [
+        "Learn how networks, operating systems, and safe authentication work",
+        "Try beginner defensive security challenges on educational platforms"
+      ],
+      "riasecCode": "ICR",
+      "aptitudeProfile": {
+        "numerical": 76,
+        "reasoning": 94,
+        "verbal": 64,
+        "spatial": 68
+      }
+    },
+    {
+      "id": "career-5",
+      "title": "Mechanical engineer",
+      "field": "Engineering & Tech",
+      "profile": {
+        "realistic": 92,
+        "investigative": 78,
+        "artistic": 40,
+        "social": 34,
+        "enterprising": 44,
+        "conventional": 58
+      },
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry, and Mathematics (PCM); verify with the official institution.",
+      "exams": "JEE Main, JEE Advanced, state CETs, or polytechnic entrance tests. Verify officially.",
+      "courses": [
+        "B.Tech / B.E. in Mechanical Engineering",
+        "Diploma in Mechanical / Mechatronics Engineering"
+      ],
+      "nextSteps": [
+        "Take apart or sketch simple mechanisms to understand gears and forces",
+        "Compare college syllabi for robotics, automotive, and manufacturing tracks"
+      ],
+      "riasecCode": "RIC",
+      "aptitudeProfile": {
+        "numerical": 85,
+        "reasoning": 84,
+        "verbal": 52,
+        "spatial": 94
+      }
+    },
+    {
+      "id": "career-6",
+      "title": "Doctor",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 64,
+        "investigative": 90,
+        "artistic": 34,
+        "social": 82,
+        "enterprising": 48,
+        "conventional": 56
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry, Biology/Biotechnology, and English; verify age and minimum marks with NMC/NTA.",
+      "exams": "NEET-UG for MBBS/BDS/AYUSH admissions in India. Verify officially.",
+      "courses": [
+        "MBBS (Bachelor of Medicine & Bachelor of Surgery)",
+        "BDS / BAMS / BHMS (allied medical degrees)"
+      ],
+      "nextSteps": [
+        "Review the official NTA NEET-UG syllabus and NCERT Biology/Chemistry",
+        "Speak with a doctor or medical student about clinical training years"
+      ],
+      "riasecCode": "ISR",
+      "aptitudeProfile": {
+        "numerical": 76,
+        "reasoning": 88,
+        "verbal": 80,
+        "spatial": 78
+      }
+    },
+    {
+      "id": "career-7",
+      "title": "Nurse",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 66,
+        "investigative": 58,
+        "artistic": 36,
+        "social": 90,
+        "enterprising": 42,
+        "conventional": 62
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with Science (PCB) for B.Sc. Nursing; ANM/GNM rules vary by state. Verify with INC/state nursing councils.",
+      "exams": "NEET-UG, AIIMS Nursing, or state nursing entrance tests. Verify officially.",
+      "courses": [
+        "B.Sc. Nursing",
+        "GNM (General Nursing & Midwifery) Diploma"
+      ],
+      "nextSteps": [
+        "Check Indian Nursing Council (INC) recognised colleges in your state",
+        "Volunteer or learn basic first aid to explore patient-care settings"
+      ],
+      "riasecCode": "SRC",
+      "aptitudeProfile": {
+        "numerical": 68,
+        "reasoning": 74,
+        "verbal": 78,
+        "spatial": 65
+      }
+    },
+    {
+      "id": "career-8",
+      "title": "Physiotherapist",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 78,
+        "investigative": 66,
+        "artistic": 40,
+        "social": 86,
+        "enterprising": 46,
+        "conventional": 44
+      },
+      "subjects": [
+        "Biology",
+        "Physics",
+        "Chemistry"
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry, and Biology (PCB); verify with the official institution.",
+      "exams": "CUET-UG, state allied health entrance tests, or university-specific tests. Verify officially.",
+      "courses": [
+        "BPT (Bachelor of Physiotherapy)",
+        "B.Sc. in Sports & Exercise Science"
+      ],
+      "nextSteps": [
+        "Learn basic human anatomy and movement science",
+        "Observe or ask a physiotherapist about rehabilitation clinics"
+      ],
+      "riasecCode": "SRI",
+      "aptitudeProfile": {
+        "numerical": 64,
+        "reasoning": 76,
+        "verbal": 75,
+        "spatial": 82
+      }
+    },
+    {
+      "id": "career-9",
+      "title": "Public health worker",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 38,
+        "investigative": 74,
+        "artistic": 42,
+        "social": 88,
+        "enterprising": 64,
+        "conventional": 54
+      },
+      "subjects": [
+        "Biology",
+        "Social Sciences / Sociology",
+        "Mathematics / Statistics"
+      ],
+      "eligibility": "Open to Science, Humanities, or Commerce students for undergraduate public health or social science degrees; verify officially.",
+      "exams": "CUET-UG or university entrance tests (MPH requires a bachelor’s degree). Verify officially.",
+      "courses": [
+        "B.Sc. / Bachelor of Public Health (BPH)",
+        "B.A. / B.Sc. in Community Health or Epidemiology"
+      ],
+      "nextSteps": [
+        "Read about community health campaigns and vaccination/sanitation programmes",
+        "Practise summarising health data clearly for non-specialists"
+      ],
+      "riasecCode": "SIE",
+      "aptitudeProfile": {
+        "numerical": 72,
+        "reasoning": 78,
+        "verbal": 85,
+        "spatial": 52
+      }
+    },
+    {
+      "id": "career-10",
+      "title": "Medical laboratory technologist",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 76,
+        "investigative": 82,
+        "artistic": 30,
+        "social": 44,
+        "enterprising": 34,
+        "conventional": 78
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with PCB (or vocational MLT in some states); verify with the official institution.",
+      "exams": "CUET-UG, state paramedical entrance exams, or institute admissions. Verify officially.",
+      "courses": [
+        "B.Sc. in Medical Laboratory Technology (BMLT)",
+        "Diploma in Medical Laboratory Technology (DMLT)"
+      ],
+      "nextSteps": [
+        "Focus on school biology and chemistry lab accuracy",
+        "Check NCAHP/state-recognised allied health programmes"
+      ],
+      "riasecCode": "ICR",
+      "aptitudeProfile": {
+        "numerical": 78,
+        "reasoning": 80,
+        "verbal": 62,
+        "spatial": 74
+      }
+    },
+    {
+      "id": "career-11",
+      "title": "Accountant",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 34,
+        "investigative": 60,
+        "artistic": 30,
+        "social": 42,
+        "enterprising": 66,
+        "conventional": 92
+      },
+      "subjects": [
+        "Accountancy",
+        "Business Studies",
+        "Mathematics / Applied Mathematics",
+        "Economics"
+      ],
+      "eligibility": "Class 12 in any stream for CA Foundation / B.Com (Commerce preferred); verify with ICAI and universities.",
+      "exams": "ICAI CA Foundation, CUET-UG, or university entrance tests. Verify officially.",
+      "courses": [
+        "B.Com (Honours / Accounting & Finance)",
+        "Chartered Accountancy (CA) / CMA / CS"
+      ],
+      "nextSteps": [
+        "Review ICAI student registration steps and sample Foundation papers",
+        "Practise keeping a clean personal or club budget sheet"
+      ],
+      "riasecCode": "CEI",
+      "aptitudeProfile": {
+        "numerical": 90,
+        "reasoning": 80,
+        "verbal": 68,
+        "spatial": 50
+      }
+    },
+    {
+      "id": "career-12",
+      "title": "Financial analyst",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 36,
+        "investigative": 86,
+        "artistic": 34,
+        "social": 40,
+        "enterprising": 72,
+        "conventional": 80
+      },
+      "subjects": [
+        "Mathematics / Applied Mathematics",
+        "Economics",
+        "Accountancy"
+      ],
+      "eligibility": "Class 12 with Mathematics often required for Economics/Finance Honours; verify with the official institution.",
+      "exams": "CUET-UG, IPMAT, NPAT, or university entrance tests. Verify officially.",
+      "courses": [
+        "B.A. / B.Sc. Economics",
+        "BBA / BMS in Finance",
+        "B.Com (Financial Markets)"
+      ],
+      "nextSteps": [
+        "Read business news and practise interpreting company financial statements",
+        "Build strong spreadsheet and ratio-analysis skills"
+      ],
+      "riasecCode": "ICE",
+      "aptitudeProfile": {
+        "numerical": 94,
+        "reasoning": 88,
+        "verbal": 74,
+        "spatial": 54
+      }
+    },
+    {
+      "id": "career-13",
+      "title": "Business manager",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 40,
+        "investigative": 52,
+        "artistic": 44,
+        "social": 68,
+        "enterprising": 88,
+        "conventional": 72
+      },
+      "subjects": [
+        "Business Studies",
+        "Economics",
+        "Accountancy",
+        "English"
+      ],
+      "eligibility": "Class 12 in any stream for most BBA/BMS programmes; verify Mathematics requirements officially.",
+      "exams": "IPMAT, CUET-UG, SET, NPAT, or institute-specific tests. Verify officially.",
+      "courses": [
+        "BBA / BMS (Bachelor of Management Studies)",
+        "Integrated BBA + MBA (5-year)"
+      ],
+      "nextSteps": [
+        "Organise a school club event or small team project from plan to review",
+        "Compare undergraduate management curricula and internship support"
+      ],
+      "riasecCode": "ECS",
+      "aptitudeProfile": {
+        "numerical": 74,
+        "reasoning": 78,
+        "verbal": 84,
+        "spatial": 52
+      }
+    },
+    {
+      "id": "career-14",
+      "title": "Economist",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 35,
+        "investigative": 90,
+        "artistic": 40,
+        "social": 50,
+        "enterprising": 68,
+        "conventional": 66
+      },
+      "subjects": [
+        "Economics",
+        "Mathematics",
+        "Statistics / History"
+      ],
+      "eligibility": "Class 12 with Mathematics is required by most top Economics Honours programmes; verify officially.",
+      "exams": "CUET-UG, ISI/GIPE/university entrance exams. Verify officially.",
+      "courses": [
+        "B.A. (Hons) / B.Sc. (Hons) Economics",
+        "Integrated M.Sc. in Economics"
+      ],
+      "nextSteps": [
+        "Explore how inflation, taxes, or public policy affect everyday life",
+        "Strengthen calculus, graphs, and structured essay writing"
+      ],
+      "riasecCode": "IEC",
+      "aptitudeProfile": {
+        "numerical": 90,
+        "reasoning": 88,
+        "verbal": 82,
+        "spatial": 55
+      }
+    },
+    {
+      "id": "career-15",
+      "title": "Entrepreneur",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 46,
+        "investigative": 68,
+        "artistic": 62,
+        "social": 58,
+        "enterprising": 94,
+        "conventional": 42
+      },
+      "subjects": [
+        "Business Studies",
+        "Economics",
+        "Accountancy / Computer Science"
+      ],
+      "eligibility": "No fixed stream required; any undergraduate degree or skill track can support venture building.",
+      "exams": "CUET-UG, IPMAT, or design/tech entrance tests depending on your domain. Verify officially.",
+      "courses": [
+        "BBA in Entrepreneurship / Innovation",
+        "Any domain degree (Tech, Design, Commerce) + startup incubators"
+      ],
+      "nextSteps": [
+        "Identify a small everyday problem at school and test a simple solution",
+        "Talk to local founders or mentors about customer feedback and costs"
+      ],
+      "riasecCode": "EIA",
+      "aptitudeProfile": {
+        "numerical": 76,
+        "reasoning": 82,
+        "verbal": 84,
+        "spatial": 60
+      }
+    },
+    {
+      "id": "career-16",
+      "title": "Biologist",
+      "field": "Pure Sciences & Research",
+      "profile": {
+        "realistic": 74,
+        "investigative": 90,
+        "artistic": 40,
+        "social": 48,
+        "enterprising": 34,
+        "conventional": 56
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics / Mathematics"
+      ],
+      "eligibility": "Class 12 with PCB (and Mathematics for some biotech/IISER tracks); verify with the official institution.",
+      "exams": "IISER Aptitude Test (IAT), NEST, CUET-UG. Verify officially.",
+      "courses": [
+        "B.Sc. in Biology / Biotechnology / Microbiology",
+        "BS-MS Dual Degree in Biological Sciences"
+      ],
+      "nextSteps": [
+        "Design a small observation notebook on plants, microbes, or ecosystems",
+        "Explore IISER, NISER, and central university science programmes"
+      ],
+      "riasecCode": "IRC",
+      "aptitudeProfile": {
+        "numerical": 76,
+        "reasoning": 86,
+        "verbal": 74,
+        "spatial": 74
+      }
+    },
+    {
+      "id": "career-17",
+      "title": "Chemist",
+      "field": "Pure Sciences & Research",
+      "profile": {
+        "realistic": 78,
+        "investigative": 88,
+        "artistic": 34,
+        "social": 36,
+        "enterprising": 38,
+        "conventional": 68
+      },
+      "subjects": [
+        "Chemistry",
+        "Mathematics",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with PCM or PCB depending on Chemistry/Chemical Engineering track; verify officially.",
+      "exams": "CUET-UG, IISER IAT, NEST, JEE Main (for Chemical Engineering). Verify officially.",
+      "courses": [
+        "B.Sc. (Hons) Chemistry",
+        "BS-MS in Chemical Sciences",
+        "B.Tech in Chemical Engineering"
+      ],
+      "nextSteps": [
+        "Practise stoichiometry, lab safety, and reaction mechanisms carefully",
+        "Compare pure chemistry research vs industrial chemical engineering"
+      ],
+      "riasecCode": "IRC",
+      "aptitudeProfile": {
+        "numerical": 86,
+        "reasoning": 86,
+        "verbal": 66,
+        "spatial": 80
+      }
+    },
+    {
+      "id": "career-18",
+      "title": "Physicist",
+      "field": "Pure Sciences & Research",
+      "profile": {
+        "realistic": 66,
+        "investigative": 96,
+        "artistic": 44,
+        "social": 34,
+        "enterprising": 36,
+        "conventional": 60
+      },
+      "subjects": [
+        "Physics",
+        "Mathematics",
+        "Chemistry"
+      ],
+      "eligibility": "Class 12 with Physics and Mathematics (PCM); verify with the official institution.",
+      "exams": "IISER IAT, NEST, JEE Advanced (for B.Tech Engineering Physics / IIST), CUET-UG. Verify officially.",
+      "courses": [
+        "B.Sc. (Hons) Physics",
+        "BS-MS in Physical Sciences",
+        "B.Tech in Engineering Physics"
+      ],
+      "nextSteps": [
+        "Derive formulas from first principles and solve conceptual physics problems",
+        "Check summer science camps or olympiad preparation resources"
+      ],
+      "riasecCode": "IRC",
+      "aptitudeProfile": {
+        "numerical": 96,
+        "reasoning": 95,
+        "verbal": 68,
+        "spatial": 90
+      }
+    },
+    {
+      "id": "career-19",
+      "title": "Environmental researcher",
+      "field": "Pure Sciences & Research",
+      "profile": {
+        "realistic": 76,
+        "investigative": 86,
+        "artistic": 42,
+        "social": 60,
+        "enterprising": 44,
+        "conventional": 48
+      },
+      "subjects": [
+        "Biology / Chemistry",
+        "Geography / Mathematics",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with Science (PCM/PCB); some B.A./B.Sc. Geography programmes accept Humanities. Verify officially.",
+      "exams": "CUET-UG, IISER IAT, or university entrance tests. Verify officially.",
+      "courses": [
+        "B.Sc. in Environmental Science",
+        "B.Tech in Environmental Engineering",
+        "B.A./B.Sc. Geography & GIS"
+      ],
+      "nextSteps": [
+        "Measure local water, waste, or air-quality data for a school project",
+        "Explore GIS mapping and climate-science undergraduate routes"
+      ],
+      "riasecCode": "IRS",
+      "aptitudeProfile": {
+        "numerical": 76,
+        "reasoning": 82,
+        "verbal": 76,
+        "spatial": 74
+      }
+    },
+    {
+      "id": "career-20",
+      "title": "Research assistant",
+      "field": "Pure Sciences & Research",
+      "profile": {
+        "realistic": 58,
+        "investigative": 84,
+        "artistic": 36,
+        "social": 46,
+        "enterprising": 35,
+        "conventional": 78
+      },
+      "subjects": [
+        "Science / Mathematics / Social Sciences",
+        "Computer Applications"
+      ],
+      "eligibility": "Undergraduate degree in a relevant discipline; start with strong Class 12 foundations. Verify officially.",
+      "exams": "CUET-UG for undergraduate entry; national fellowships later. Verify officially.",
+      "courses": [
+        "B.Sc. / B.A. (Hons) with Research (NEP 4-year track)",
+        "Integrated BS-MS programmes"
+      ],
+      "nextSteps": [
+        "Learn how to read a research paper and record citations accurately",
+        "Ask teachers about school science exhibitions or research internships"
+      ],
+      "riasecCode": "ICR",
+      "aptitudeProfile": {
+        "numerical": 80,
+        "reasoning": 84,
+        "verbal": 74,
+        "spatial": 64
+      }
+    },
+    {
+      "id": "career-21",
+      "title": "Historian",
+      "field": "Arts & Humanities",
+      "profile": {
+        "realistic": 36,
+        "investigative": 86,
+        "artistic": 68,
+        "social": 56,
+        "enterprising": 38,
+        "conventional": 62
+      },
+      "subjects": [
+        "History",
+        "Political Science",
+        "Sociology / Languages"
+      ],
+      "eligibility": "Class 12 in any stream for most B.A. History programmes; verify with the official institution.",
+      "exams": "CUET-UG or university-specific entrance tests. Verify officially.",
+      "courses": [
+        "B.A. (Hons) History",
+        "B.A. in Archaeology / Heritage Management"
+      ],
+      "nextSteps": [
+        "Compare primary sources from two viewpoints on a historical event",
+        "Visit a local archive or museum and note how evidence is curated"
+      ],
+      "riasecCode": "IAC",
+      "aptitudeProfile": {
+        "numerical": 52,
+        "reasoning": 82,
+        "verbal": 92,
+        "spatial": 52
+      }
+    },
+    {
+      "id": "career-22",
+      "title": "Journalist",
+      "field": "Arts & Humanities",
+      "profile": {
+        "realistic": 38,
+        "investigative": 72,
+        "artistic": 84,
+        "social": 64,
+        "enterprising": 74,
+        "conventional": 40
+      },
+      "subjects": [
+        "English / Regional Languages",
+        "Political Science",
+        "History / Media Studies"
+      ],
+      "eligibility": "Class 12 in any stream; strong language and general awareness matter most. Verify officially.",
+      "exams": "CUET-UG, IIMC/university media entrance tests. Verify officially.",
+      "courses": [
+        "B.A. in Journalism & Mass Communication (BJMC)",
+        "B.A. in Literature / Political Science + Media"
+      ],
+      "nextSteps": [
+        "Write short fact-checked articles or interviews for your school newsletter",
+        "Practise editing long drafts down to clear, accurate summaries"
+      ],
+      "riasecCode": "AEI",
+      "aptitudeProfile": {
+        "numerical": 56,
+        "reasoning": 78,
+        "verbal": 94,
+        "spatial": 50
+      }
+    },
+    {
+      "id": "career-23",
+      "title": "Teacher",
+      "field": "Arts & Humanities",
+      "profile": {
+        "realistic": 40,
+        "investigative": 54,
+        "artistic": 68,
+        "social": 92,
+        "enterprising": 58,
+        "conventional": 56
+      },
+      "subjects": [
+        "Your preferred teaching subject(s)",
+        "Psychology / Languages"
+      ],
+      "eligibility": "Class 12 for 4-year Integrated Teacher Education Programme (ITEP), or graduation + B.Ed.; CTET/TET for school roles. Verify with NCTE.",
+      "exams": "NCET (for ITEP), CUET-UG, state B.Ed. CETs, CTET / State TET. Verify officially.",
+      "courses": [
+        "4-year Integrated B.A./B.Sc./B.Com B.Ed. (ITEP)",
+        "Subject Bachelor’s + B.Ed."
+      ],
+      "nextSteps": [
+        "Peer-tutor a younger student and reflect on what helped them grasp a concept",
+        "Check NCTE-approved ITEP institutions"
+      ],
+      "riasecCode": "SAE",
+      "aptitudeProfile": {
+        "numerical": 64,
+        "reasoning": 74,
+        "verbal": 88,
+        "spatial": 56
+      }
+    },
+    {
+      "id": "career-24",
+      "title": "Social researcher",
+      "field": "Arts & Humanities",
+      "profile": {
+        "realistic": 34,
+        "investigative": 84,
+        "artistic": 56,
+        "social": 86,
+        "enterprising": 44,
+        "conventional": 58
+      },
+      "subjects": [
+        "Sociology",
+        "Psychology",
+        "Economics / Mathematics"
+      ],
+      "eligibility": "Class 12 in any stream; quantitative/statistics skills are helpful. Verify officially.",
+      "exams": "CUET-UG, TISS-BAT / university entrance tests. Verify officially.",
+      "courses": [
+        "B.A. / B.Sc. in Sociology, Psychology, or Social Work",
+        "B.A. in Development Studies / Public Policy"
+      ],
+      "nextSteps": [
+        "Design a small anonymous school survey and summarise what the data shows",
+        "Read how social researchers avoid leading questions"
+      ],
+      "riasecCode": "SIA",
+      "aptitudeProfile": {
+        "numerical": 74,
+        "reasoning": 82,
+        "verbal": 86,
+        "spatial": 50
+      }
+    },
+    {
+      "id": "career-25",
+      "title": "Writer",
+      "field": "Arts & Humanities",
+      "profile": {
+        "realistic": 32,
+        "investigative": 68,
+        "artistic": 94,
+        "social": 52,
+        "enterprising": 46,
+        "conventional": 44
+      },
+      "subjects": [
+        "English / Literature",
+        "Languages",
+        "History / Psychology"
+      ],
+      "eligibility": "Class 12 in any stream; portfolios and reading breadth matter across fields. Verify officially.",
+      "exams": "CUET-UG or university humanities entrance tests. Verify officially.",
+      "courses": [
+        "B.A. (Hons) English / Comparative Literature",
+        "B.A. in Creative Writing / Communication"
+      ],
+      "nextSteps": [
+        "Keep a regular writing notebook across essays, fiction, or scripts",
+        "Ask a teacher for specific feedback on clarity and structure"
+      ],
+      "riasecCode": "AIS",
+      "aptitudeProfile": {
+        "numerical": 48,
+        "reasoning": 76,
+        "verbal": 96,
+        "spatial": 54
+      }
+    },
+    {
+      "id": "career-26",
+      "title": "Advocate",
+      "field": "Law",
+      "profile": {
+        "realistic": 34,
+        "investigative": 66,
+        "artistic": 48,
+        "social": 70,
+        "enterprising": 90,
+        "conventional": 52
+      },
+      "subjects": [
+        "English",
+        "Political Science / History",
+        "Legal Studies / Economics"
+      ],
+      "eligibility": "Class 12 in any stream for 5-year Integrated LLB (45%+ typical minimum); verify with BCI and law universities.",
+      "exams": "CLAT, AILET, SLAT, MH-CET Law; AIBE after graduation for practice. Verify officially.",
+      "courses": [
+        "B.A. LL.B. / B.B.A. LL.B. / B.Com. LL.B. (5-year integrated)",
+        "3-year LL.B. after any graduation"
+      ],
+      "nextSteps": [
+        "Read a landmark judgment summary and practise structured debate",
+        "Review the official CLAT Consortium syllabus (reading, legal reasoning, GK)"
+      ],
+      "riasecCode": "ESI",
+      "aptitudeProfile": {
+        "numerical": 58,
+        "reasoning": 88,
+        "verbal": 94,
+        "spatial": 48
+      }
+    },
+    {
+      "id": "career-27",
+      "title": "Legal researcher",
+      "field": "Law",
+      "profile": {
+        "realistic": 32,
+        "investigative": 88,
+        "artistic": 42,
+        "social": 50,
+        "enterprising": 46,
+        "conventional": 80
+      },
+      "subjects": [
+        "Legal Studies",
+        "Political Science",
+        "English",
+        "History"
+      ],
+      "eligibility": "Class 12 in any stream for 5-year Integrated LLB; verify with the official institution.",
+      "exams": "CLAT, AILET, CUET-UG (for 3-year/BA routes). Verify officially.",
+      "courses": [
+        "B.A. LL.B. (Hons)",
+        "LL.M. (after LL.B. for academic/research depth)"
+      ],
+      "nextSteps": [
+        "Practise reading dense passages and spotting assumptions or exceptions",
+        "Follow constitutional and policy discussions from reliable sources"
+      ],
+      "riasecCode": "ICS",
+      "aptitudeProfile": {
+        "numerical": 60,
+        "reasoning": 90,
+        "verbal": 92,
+        "spatial": 48
+      }
+    },
+    {
+      "id": "career-28",
+      "title": "Corporate legal assistant",
+      "field": "Law",
+      "profile": {
+        "realistic": 34,
+        "investigative": 58,
+        "artistic": 34,
+        "social": 52,
+        "enterprising": 68,
+        "conventional": 88
+      },
+      "subjects": [
+        "English",
+        "Commerce / Accountancy",
+        "Legal Studies"
+      ],
+      "eligibility": "Class 12 in any stream for paralegal diplomas, CS, or LLB; verify officially.",
+      "exams": "ICSI CSEET (for Company Secretary), CLAT, or university tests. Verify officially.",
+      "courses": [
+        "B.B.A. LL.B. / B.Com. LL.B.",
+        "Company Secretary (CS) + B.Com",
+        "Diploma in Paralegal Practice"
+      ],
+      "nextSteps": [
+        "Learn how contracts, compliance checklists, and company filings work",
+        "Practise careful proofreading of rules and terms"
+      ],
+      "riasecCode": "CEI",
+      "aptitudeProfile": {
+        "numerical": 68,
+        "reasoning": 80,
+        "verbal": 86,
+        "spatial": 48
+      }
+    },
+    {
+      "id": "career-29",
+      "title": "Public prosecutor",
+      "field": "Law",
+      "profile": {
+        "realistic": 36,
+        "investigative": 74,
+        "artistic": 40,
+        "social": 64,
+        "enterprising": 86,
+        "conventional": 62
+      },
+      "subjects": [
+        "Political Science",
+        "English",
+        "Legal Studies / History"
+      ],
+      "eligibility": "LL.B. degree + Bar Council enrolment + required years of practice and state judicial/prosecution exams. Verify officially.",
+      "exams": "CLAT/AILET for LLB; State Public Service Commission APP/APO exams later. Verify officially.",
+      "courses": [
+        "5-year Integrated LL.B.",
+        "3-year LL.B. after graduation"
+      ],
+      "nextSteps": [
+        "Build strong reading comprehension and evidence-based argumentation",
+        "Observe moot courts or mock trials if offered at school"
+      ],
+      "riasecCode": "EIS",
+      "aptitudeProfile": {
+        "numerical": 60,
+        "reasoning": 90,
+        "verbal": 92,
+        "spatial": 50
+      }
+    },
+    {
+      "id": "career-30",
+      "title": "Policy officer",
+      "field": "Law",
+      "profile": {
+        "realistic": 34,
+        "investigative": 78,
+        "artistic": 44,
+        "social": 68,
+        "enterprising": 82,
+        "conventional": 60
+      },
+      "subjects": [
+        "Political Science",
+        "Economics",
+        "Sociology / English"
+      ],
+      "eligibility": "Class 12 in any stream for undergraduate policy/social-science degrees; verify officially.",
+      "exams": "CUET-UG, CLAT, or university entrance tests. Verify officially.",
+      "courses": [
+        "B.A. in Public Policy / Political Science / Economics",
+        "B.A. LL.B."
+      ],
+      "nextSteps": [
+        "Pick one public issue (transport, education, environment) and write a 1-page policy brief",
+        "Compare costs, stakeholders, and evidence behind two solutions"
+      ],
+      "riasecCode": "EIS",
+      "aptitudeProfile": {
+        "numerical": 70,
+        "reasoning": 84,
+        "verbal": 88,
+        "spatial": 50
+      }
+    },
+    {
+      "id": "career-31",
+      "title": "Graphic designer",
+      "field": "Design & Creative",
+      "profile": {
+        "realistic": 64,
+        "investigative": 48,
+        "artistic": 92,
+        "social": 42,
+        "enterprising": 52,
+        "conventional": 46
+      },
+      "subjects": [
+        "Fine Arts / Commercial Art",
+        "Design",
+        "Computer Applications"
+      ],
+      "eligibility": "Class 12 in any stream; design entrances focus on visual aptitude and portfolio. Verify officially.",
+      "exams": "UCEED, NID DAT, NIFT, CUET-UG, or institute portfolio reviews. Verify officially.",
+      "courses": [
+        "B.Des in Communication / Graphic Design",
+        "BFA (Bachelor of Fine Arts)"
+      ],
+      "nextSteps": [
+        "Create a small portfolio of posters, typography, and layout redesigns",
+        "Practise sketching everyday objects from different angles"
+      ],
+      "riasecCode": "ARE",
+      "aptitudeProfile": {
+        "numerical": 52,
+        "reasoning": 68,
+        "verbal": 68,
+        "spatial": 92
+      }
+    },
+    {
+      "id": "career-32",
+      "title": "UX designer",
+      "field": "Design & Creative",
+      "profile": {
+        "realistic": 46,
+        "investigative": 76,
+        "artistic": 86,
+        "social": 68,
+        "enterprising": 54,
+        "conventional": 48
+      },
+      "subjects": [
+        "Design / Fine Arts",
+        "Psychology",
+        "Computer Science / Mathematics"
+      ],
+      "eligibility": "Class 12 in any stream (IITs via UCEED may have stream rules for some seats—verify officially).",
+      "exams": "UCEED, NID DAT, MIT/private design entrance tests. Verify officially.",
+      "courses": [
+        "B.Des in Interaction / UX Design",
+        "B.Sc. in Human-Computer Interaction / Digital Design"
+      ],
+      "nextSteps": [
+        "Take an app you use and sketch how to make one screen clearer for a first-time user",
+        "Learn basic wireframing and interview a classmate about how they use it"
+      ],
+      "riasecCode": "AIS",
+      "aptitudeProfile": {
+        "numerical": 64,
+        "reasoning": 82,
+        "verbal": 78,
+        "spatial": 86
+      }
+    },
+    {
+      "id": "career-33",
+      "title": "Animator",
+      "field": "Design & Creative",
+      "profile": {
+        "realistic": 72,
+        "investigative": 54,
+        "artistic": 94,
+        "social": 38,
+        "enterprising": 40,
+        "conventional": 44
+      },
+      "subjects": [
+        "Fine Arts",
+        "Multimedia / Computer Graphics",
+        "English"
+      ],
+      "eligibility": "Class 12 in any stream; drawing and storytelling portfolios are key. Verify officially.",
+      "exams": "NID DAT, UCEED, or animation/media institute tests. Verify officially.",
+      "courses": [
+        "B.Des in Animation & Film Design",
+        "B.Sc. / B.A. in Animation & VFX"
+      ],
+      "nextSteps": [
+        "Make a short flipbook or 10-second stop-motion clip",
+        "Study motion, timing, and perspective in character sketches"
+      ],
+      "riasecCode": "ARI",
+      "aptitudeProfile": {
+        "numerical": 56,
+        "reasoning": 70,
+        "verbal": 64,
+        "spatial": 96
+      }
+    },
+    {
+      "id": "career-34",
+      "title": "Product designer",
+      "field": "Design & Creative",
+      "profile": {
+        "realistic": 76,
+        "investigative": 72,
+        "artistic": 88,
+        "social": 48,
+        "enterprising": 58,
+        "conventional": 42
+      },
+      "subjects": [
+        "Physics / Mathematics",
+        "Design / Engineering Graphics",
+        "Fine Arts"
+      ],
+      "eligibility": "Class 12 in any stream for many B.Des programmes; PCM required for some IIT seats. Verify officially.",
+      "exams": "UCEED, NID DAT, CEED (postgraduate). Verify officially.",
+      "courses": [
+        "B.Des in Industrial / Product Design",
+        "B.Tech in Design / Mechanical + Design"
+      ],
+      "nextSteps": [
+        "Redesign an everyday object (like a school bag or water bottle) with labelled sketches",
+        "Build a cardboard or clay prototype to test ergonomics"
+      ],
+      "riasecCode": "ARI",
+      "aptitudeProfile": {
+        "numerical": 68,
+        "reasoning": 80,
+        "verbal": 70,
+        "spatial": 94
+      }
+    },
+    {
+      "id": "career-35",
+      "title": "Photographer",
+      "field": "Design & Creative",
+      "profile": {
+        "realistic": 78,
+        "investigative": 42,
+        "artistic": 90,
+        "social": 48,
+        "enterprising": 62,
+        "conventional": 38
+      },
+      "subjects": [
+        "Fine Arts",
+        "Media Studies",
+        "Physics / Computer Applications"
+      ],
+      "eligibility": "Class 12 in any stream; portfolio quality matters most. Verify officially.",
+      "exams": "NID DAT, CUET-UG, or institute-specific creative tests. Verify officially.",
+      "courses": [
+        "B.A. / B.F.A. in Photography & Visual Arts",
+        "Diploma in Commercial / Documentary Photography"
+      ],
+      "nextSteps": [
+        "Shoot a 10-photo story on one local theme using natural light",
+        "Learn composition, exposure, and ethical photojournalism"
+      ],
+      "riasecCode": "ARE",
+      "aptitudeProfile": {
+        "numerical": 50,
+        "reasoning": 64,
+        "verbal": 62,
+        "spatial": 90
+      }
+    },
+    {
+      "id": "career-36",
+      "title": "Army officer",
+      "field": "Defence & Government Services",
+      "profile": {
+        "realistic": 82,
+        "investigative": 48,
+        "artistic": 32,
+        "social": 64,
+        "enterprising": 90,
+        "conventional": 58
+      },
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "English",
+        "General Awareness"
+      ],
+      "eligibility": "Class 12 in any stream for Army wing of NDA; strict age, marital, and medical standards apply. Verify with UPSC.",
+      "exams": "UPSC NDA & NA Examination + SSB Interview + Medicals; or CDS/TES after graduation/12th. Verify officially.",
+      "courses": [
+        "NDA (3-year degree + IMA training)",
+        "Any graduation + CDS (IMA / OTA)"
+      ],
+      "nextSteps": [
+        "Read the latest UPSC NDA official notification for age and medical rules",
+        "Build steady physical fitness, current affairs, and team leadership"
+      ],
+      "riasecCode": "ERS",
+      "aptitudeProfile": {
+        "numerical": 72,
+        "reasoning": 84,
+        "verbal": 78,
+        "spatial": 82
+      }
+    },
+    {
+      "id": "career-37",
+      "title": "Air Force officer",
+      "field": "Defence & Government Services",
+      "profile": {
+        "realistic": 88,
+        "investigative": 78,
+        "artistic": 34,
+        "social": 46,
+        "enterprising": 74,
+        "conventional": 62
+      },
+      "subjects": [
+        "Physics",
+        "Mathematics",
+        "English"
+      ],
+      "eligibility": "Class 12 with Physics and Mathematics for Air Force wing of NDA and AFCAT Flying/Technical; strict medicals. Verify with UPSC/IAF.",
+      "exams": "UPSC NDA & NA, AFCAT, CDS + AFSB + CPSS (for flying). Verify officially.",
+      "courses": [
+        "NDA (Air Force Wing)",
+        "B.Tech / B.Sc. (PCM) + AFCAT / CDS"
+      ],
+      "nextSteps": [
+        "Strengthen Physics, Mathematics, and spatial orientation",
+        "Check official Indian Air Force / UPSC eligibility and vision standards"
+      ],
+      "riasecCode": "RIE",
+      "aptitudeProfile": {
+        "numerical": 86,
+        "reasoning": 88,
+        "verbal": 76,
+        "spatial": 95
+      }
+    },
+    {
+      "id": "career-38",
+      "title": "Navy officer",
+      "field": "Defence & Government Services",
+      "profile": {
+        "realistic": 86,
+        "investigative": 66,
+        "artistic": 32,
+        "social": 50,
+        "enterprising": 80,
+        "conventional": 64
+      },
+      "subjects": [
+        "Physics",
+        "Mathematics",
+        "Chemistry",
+        "English"
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry, and Mathematics (PCM) for Navy wing of NDA / 10+2 B.Tech Cadet Entry. Verify with UPSC/Indian Navy.",
+      "exams": "UPSC NDA & NA, JEE Main (for 10+2 B.Tech Cadet Entry), CDS + SSB. Verify officially.",
+      "courses": [
+        "NDA / Indian Naval Academy (INA)",
+        "B.Tech via 10+2 Cadet Entry Scheme"
+      ],
+      "nextSteps": [
+        "Verify PCM and JEE Main requirements on the official Join Indian Navy portal",
+        "Develop swimming, endurance, and teamwork habits"
+      ],
+      "riasecCode": "REI",
+      "aptitudeProfile": {
+        "numerical": 82,
+        "reasoning": 84,
+        "verbal": 74,
+        "spatial": 88
+      }
+    },
+    {
+      "id": "career-39",
+      "title": "Civil services officer",
+      "field": "Defence & Government Services",
+      "profile": {
+        "realistic": 38,
+        "investigative": 68,
+        "artistic": 42,
+        "social": 78,
+        "enterprising": 88,
+        "conventional": 72
+      },
+      "subjects": [
+        "History",
+        "Political Science",
+        "Economics",
+        "Geography / English"
+      ],
+      "eligibility": "Any recognised bachelor’s degree (in any stream) + age/attempt rules; verify with UPSC / State PSCs.",
+      "exams": "UPSC Civil Services Examination (CSE) or State PSCs after graduation. Verify officially.",
+      "courses": [
+        "Any strong Undergraduate Degree (B.A. / B.Sc. / B.Com / B.Tech / LL.B.)"
+      ],
+      "nextSteps": [
+        "Build a habit of reading NCERT social sciences and balanced news editorials",
+        "Practise clear, structured writing and ethical reasoning"
+      ],
+      "riasecCode": "ESC",
+      "aptitudeProfile": {
+        "numerical": 76,
+        "reasoning": 88,
+        "verbal": 92,
+        "spatial": 56
+      }
+    },
+    {
+      "id": "career-40",
+      "title": "Emergency response officer",
+      "field": "Defence & Government Services",
+      "profile": {
+        "realistic": 88,
+        "investigative": 52,
+        "artistic": 32,
+        "social": 78,
+        "enterprising": 68,
+        "conventional": 54
+      },
+      "subjects": [
+        "Physics / Chemistry",
+        "Geography",
+        "Physical Education"
+      ],
+      "eligibility": "Varies by fire, rescue, or disaster management role (Class 12 Science or engineering/diploma). Verify officially.",
+      "exams": "State fire/police recruitment tests, NFSC entrance, or university disaster-management admissions. Verify officially.",
+      "courses": [
+        "B.E. / Diploma in Fire & Safety Engineering",
+        "B.Sc. / Certificate in Disaster Management"
+      ],
+      "nextSteps": [
+        "Learn certified first aid, CPR, and school safety drill coordination",
+        "Check National Fire Service College (NFSC) or state recruitment notices"
+      ],
+      "riasecCode": "RSE",
+      "aptitudeProfile": {
+        "numerical": 64,
+        "reasoning": 80,
+        "verbal": 72,
+        "spatial": 84
+      }
+    },
+    {
+      "id": "career-41",
+      "title": "Electrician",
+      "field": "Vocational & Skill Courses",
+      "profile": {
+        "realistic": 90,
+        "investigative": 64,
+        "artistic": 32,
+        "social": 40,
+        "enterprising": 44,
+        "conventional": 74
+      },
+      "subjects": [
+        "Physics / Science",
+        "Mathematics",
+        "Vocational / Electrical Technology"
+      ],
+      "eligibility": "Class 10 or 12 depending on ITI / Polytechnic Diploma track; verify with NCVT/SCVT or state technical board.",
+      "exams": "State ITI / Polytechnic entrance or merit-based admissions. Verify officially.",
+      "courses": [
+        "ITI Electrician Trade (NCVT)",
+        "Diploma in Electrical Engineering (Polytechnic)"
+      ],
+      "nextSteps": [
+        "Practise safe basic circuit experiments and reading wiring diagrams",
+        "Check Skill India / NCVT ITI centres and apprenticeship options"
+      ],
+      "riasecCode": "RCI",
+      "aptitudeProfile": {
+        "numerical": 72,
+        "reasoning": 76,
+        "verbal": 56,
+        "spatial": 84
+      }
+    },
+    {
+      "id": "career-42",
+      "title": "Automotive technician",
+      "field": "Vocational & Skill Courses",
+      "profile": {
+        "realistic": 92,
+        "investigative": 72,
+        "artistic": 34,
+        "social": 38,
+        "enterprising": 42,
+        "conventional": 62
+      },
+      "subjects": [
+        "Science",
+        "Mathematics",
+        "Vocational Automotive"
+      ],
+      "eligibility": "Class 10 or 12 depending on ITI / Polytechnic Diploma; verify with state technical board.",
+      "exams": "State Polytechnic / ITI admissions or Skill India programmes. Verify officially.",
+      "courses": [
+        "ITI Mechanic Motor Vehicle (MMV)",
+        "Diploma in Automobile / EV Engineering"
+      ],
+      "nextSteps": [
+        "Learn how combustion and electric-vehicle drivetrains differ",
+        "Explore ASDC (Automotive Skills Development Council) certified courses"
+      ],
+      "riasecCode": "RIC",
+      "aptitudeProfile": {
+        "numerical": 68,
+        "reasoning": 78,
+        "verbal": 54,
+        "spatial": 86
+      }
+    },
+    {
+      "id": "career-43",
+      "title": "Welder",
+      "field": "Vocational & Skill Courses",
+      "profile": {
+        "realistic": 94,
+        "investigative": 48,
+        "artistic": 42,
+        "social": 34,
+        "enterprising": 40,
+        "conventional": 68
+      },
+      "subjects": [
+        "Science",
+        "Mathematics",
+        "Workshop / Engineering Drawing"
+      ],
+      "eligibility": "Class 8/10+ for ITI Welder; Class 10/12 for Fabrication Diploma. Verify with NCVT/state board.",
+      "exams": "State ITI / Skill India admissions and trade certifications. Verify officially.",
+      "courses": [
+        "ITI Welder / Fitter Trade (NCVT)",
+        "Diploma in Fabrication & Industrial Safety"
+      ],
+      "nextSteps": [
+        "Practise reading blueprint symbols, tolerances, and workshop safety rules",
+        "Look into certified apprenticeships in manufacturing or shipbuilding"
+      ],
+      "riasecCode": "RCI",
+      "aptitudeProfile": {
+        "numerical": 62,
+        "reasoning": 68,
+        "verbal": 50,
+        "spatial": 88
+      }
+    },
+    {
+      "id": "career-44",
+      "title": "Chef",
+      "field": "Vocational & Skill Courses",
+      "profile": {
+        "realistic": 84,
+        "investigative": 44,
+        "artistic": 78,
+        "social": 46,
+        "enterprising": 64,
+        "conventional": 52
+      },
+      "subjects": [
+        "Home Science / Food Production",
+        "English",
+        "Business Studies"
+      ],
+      "eligibility": "Class 12 in any stream for B.Sc. Hospitality; Class 10/12 for culinary craft diplomas. Verify officially.",
+      "exams": "NCHMCT JEE, institute culinary entrance tests. Verify officially.",
+      "courses": [
+        "B.Sc. in Hospitality & Hotel Administration",
+        "Diploma in Culinary Arts / Food Production"
+      ],
+      "nextSteps": [
+        "Practise budgeting, hygiene, and timing while cooking full meals at home",
+        "Check IHM (Institute of Hotel Management) programmes via NCHMCT"
+      ],
+      "riasecCode": "RAE",
+      "aptitudeProfile": {
+        "numerical": 64,
+        "reasoning": 68,
+        "verbal": 62,
+        "spatial": 78
+      }
+    },
+    {
+      "id": "career-45",
+      "title": "Healthcare technician",
+      "field": "Vocational & Skill Courses",
+      "profile": {
+        "realistic": 82,
+        "investigative": 56,
+        "artistic": 32,
+        "social": 66,
+        "enterprising": 38,
+        "conventional": 74
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics"
+      ],
+      "eligibility": "Class 12 (PCB for most allied health diplomas/degrees); some technician certificates accept Class 10. Verify officially.",
+      "exams": "State paramedical / allied health admissions or CUET-UG. Verify officially.",
+      "courses": [
+        "Diploma / B.Sc. in Operation Theatre, Radiology, or Dialysis Technology",
+        "NSQF Healthcare Technician Certifications"
+      ],
+      "nextSteps": [
+        "Learn basic medical terminology, hygiene, and equipment calibration",
+        "Verify course recognition with state allied-health councils"
+      ],
+      "riasecCode": "RCS",
+      "aptitudeProfile": {
+        "numerical": 66,
+        "reasoning": 72,
+        "verbal": 64,
+        "spatial": 76
+      }
+    },
+    {
+      "id": "career-46",
+      "title": "Chartered Accountant (CA)",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 34,
+        "investigative": 68,
+        "artistic": 28,
+        "social": 44,
+        "enterprising": 72,
+        "conventional": 95
+      },
+      "aptitudeProfile": {
+        "numerical": 94,
+        "reasoning": 86,
+        "verbal": 72,
+        "spatial": 48
+      },
+      "subjects": [
+        "Accountancy",
+        "Business Studies",
+        "Economics",
+        "Mathematics / Applied Mathematics"
+      ],
+      "eligibility": "Class 12 in any stream for CA Foundation (or direct Intermediate after graduation); verify with ICAI.",
+      "exams": "ICAI CA Foundation, Intermediate & Final + 2-year practical articleship. Verify officially.",
+      "courses": [
+        "ICAI Chartered Accountancy (CA)",
+        "B.Com (regular or distance alongside CA)"
+      ],
+      "nextSteps": [
+        "Review the ICAI CA Foundation syllabus and registration dates",
+        "Practise ledger, GST, and balance-sheet problems with speed and accuracy"
+      ],
+      "riasecCode": "CEI"
+    },
+    {
+      "id": "career-47",
+      "title": "Company Secretary (CS)",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 30,
+        "investigative": 66,
+        "artistic": 32,
+        "social": 54,
+        "enterprising": 74,
+        "conventional": 93
+      },
+      "aptitudeProfile": {
+        "numerical": 72,
+        "reasoning": 86,
+        "verbal": 90,
+        "spatial": 46
+      },
+      "subjects": [
+        "Business Studies",
+        "Accountancy",
+        "Legal Studies / English",
+        "Economics"
+      ],
+      "eligibility": "Class 12 in any stream for ICSI CSEET; verify exemptions and training rules with ICSI.",
+      "exams": "ICSI CSEET, CS Executive, CS Professional + mandatory management training. Verify officially.",
+      "courses": [
+        "ICSI Company Secretary (CS)",
+        "B.Com / B.B.A. / LL.B. alongside CS"
+      ],
+      "nextSteps": [
+        "Review the ICSI CSEET syllabus (Business Communication, Legal Aptitude, Economics)",
+        "Read how listed companies run Board & AGM meetings"
+      ],
+      "riasecCode": "CES"
+    },
+    {
+      "id": "career-48",
+      "title": "Cost & Management Accountant (CMA)",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 42,
+        "investigative": 76,
+        "artistic": 28,
+        "social": 38,
+        "enterprising": 64,
+        "conventional": 90
+      },
+      "aptitudeProfile": {
+        "numerical": 92,
+        "reasoning": 86,
+        "verbal": 66,
+        "spatial": 52
+      },
+      "subjects": [
+        "Accountancy",
+        "Mathematics / Applied Mathematics",
+        "Economics",
+        "Business Studies"
+      ],
+      "eligibility": "Class 12 in any stream for ICMAI CMA Foundation; verify with ICMAI.",
+      "exams": "ICMAI CMA Foundation, Intermediate & Final + practical training. Verify officially.",
+      "courses": [
+        "ICMAI Cost & Management Accountancy (CMA)",
+        "B.Com (Accounting & Costing)"
+      ],
+      "nextSteps": [
+        "Calculate the full cost breakdown (materials, labour, packaging) of an everyday product",
+        "Check ICMAI syllabus and PSU recruitment tracks"
+      ],
+      "riasecCode": "CIE"
+    },
+    {
+      "id": "career-49",
+      "title": "Investment Banker",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 34,
+        "investigative": 82,
+        "artistic": 36,
+        "social": 54,
+        "enterprising": 92,
+        "conventional": 76
+      },
+      "aptitudeProfile": {
+        "numerical": 94,
+        "reasoning": 90,
+        "verbal": 84,
+        "spatial": 54
+      },
+      "subjects": [
+        "Mathematics / Applied Mathematics",
+        "Economics",
+        "Accountancy",
+        "English"
+      ],
+      "eligibility": "Strong quantitative undergraduate degree (B.Com Hons / Economics / B.Tech / BMS) + MBA (IIMs/XLRI) or CA/CFA. Verify officially.",
+      "exams": "CUET-UG / IPMAT for undergrad; CAT / XAT / CFA for finance entry. Verify officially.",
+      "courses": [
+        "B.Com (Hons) / B.A. (Hons) Economics / BMS-FIA",
+        "MBA (Finance) / CFA / CA"
+      ],
+      "nextSteps": [
+        "Learn how companies raise money via IPOs and why two companies merge",
+        "Practise fast mental maths, Excel shortcuts, and clear pitch decks"
+      ],
+      "riasecCode": "ECI"
+    },
+    {
+      "id": "career-50",
+      "title": "Actuary & Risk Analyst",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 38,
+        "investigative": 94,
+        "artistic": 30,
+        "social": 36,
+        "enterprising": 48,
+        "conventional": 86
+      },
+      "aptitudeProfile": {
+        "numerical": 98,
+        "reasoning": 94,
+        "verbal": 70,
+        "spatial": 60
+      },
+      "subjects": [
+        "Mathematics",
+        "Statistics",
+        "Economics",
+        "Computer Science"
+      ],
+      "eligibility": "Class 12 with strong Mathematics (85%+ recommended); clear IAI ACET or IFoA papers. Verify with Institute of Actuaries of India.",
+      "exams": "ACET (Institute of Actuaries of India), CUET-UG (B.Sc. Actuarial/Stats). Verify officially.",
+      "courses": [
+        "B.Sc. in Actuarial Science / Statistics / Mathematics",
+        "IAI / IFoA Actuarial Fellowship Papers"
+      ],
+      "nextSteps": [
+        "Check the official IAI ACET sample paper in probability and calculus",
+        "Learn how life/health insurance premiums are priced using risk data"
+      ],
+      "riasecCode": "ICR"
+    },
+    {
+      "id": "career-51",
+      "title": "Digital Marketing & Brand Strategist",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 36,
+        "investigative": 62,
+        "artistic": 80,
+        "social": 66,
+        "enterprising": 86,
+        "conventional": 52
+      },
+      "aptitudeProfile": {
+        "numerical": 72,
+        "reasoning": 76,
+        "verbal": 88,
+        "spatial": 64
+      },
+      "subjects": [
+        "Business Studies",
+        "English",
+        "Economics / Psychology",
+        "Informatics Practices"
+      ],
+      "eligibility": "Class 12 in any stream for BBA/BMS/Mass Media; portfolios and campaign metrics matter greatly. Verify officially.",
+      "exams": "IPMAT, CUET-UG, NPAT, SET, or university management/media tests. Verify officially.",
+      "courses": [
+        "BBA / BMS in Marketing",
+        "B.A. in Advertising & Brand Management",
+        "MBA in Marketing"
+      ],
+      "nextSteps": [
+        "Pick a local brand, audit its social/website funnel, and propose 3 measurable campaign ideas",
+        "Learn basic Google Analytics / SEO & A/B testing concepts"
+      ],
+      "riasecCode": "EAC"
+    },
+    {
+      "id": "career-52",
+      "title": "Banking & Insurance Officer",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 34,
+        "investigative": 58,
+        "artistic": 30,
+        "social": 62,
+        "enterprising": 74,
+        "conventional": 88
+      },
+      "aptitudeProfile": {
+        "numerical": 84,
+        "reasoning": 84,
+        "verbal": 78,
+        "spatial": 50
+      },
+      "subjects": [
+        "Accountancy",
+        "Economics",
+        "Mathematics",
+        "English"
+      ],
+      "eligibility": "Any recognised bachelor’s degree for IBPS/SBI PO, RBI Grade B, LIC AAO; verify age and exam rules officially.",
+      "exams": "IBPS PO, SBI PO, RBI Grade B, SEBI Grade A, LIC AAO (after graduation). Verify officially.",
+      "courses": [
+        "B.Com / B.A. Economics / BBA / any Bachelor’s Degree"
+      ],
+      "nextSteps": [
+        "Practise speed arithmetic, data interpretation, and banking/RBI awareness",
+        "Understand how repo rates, loans, and digital payments (UPI) work"
+      ],
+      "riasecCode": "CES"
+    },
+    {
+      "id": "career-53",
+      "title": "Supply Chain & Logistics Manager",
+      "field": "Commerce & Finance",
+      "profile": {
+        "realistic": 64,
+        "investigative": 66,
+        "artistic": 30,
+        "social": 52,
+        "enterprising": 78,
+        "conventional": 82
+      },
+      "aptitudeProfile": {
+        "numerical": 82,
+        "reasoning": 84,
+        "verbal": 70,
+        "spatial": 72
+      },
+      "subjects": [
+        "Business Studies",
+        "Mathematics",
+        "Economics",
+        "Geography / Computer Science"
+      ],
+      "eligibility": "Class 12 in any stream for BBA/BMS Logistics; PCM for Industrial Engineering. Verify officially.",
+      "exams": "CUET-UG, IPMAT, CAT/XAT (for MBA in Operations / NITIE-IIM Mumbai). Verify officially.",
+      "courses": [
+        "BBA in Supply Chain & Logistics",
+        "B.Tech Industrial Engineering / B.Com + MBA Operations (IIM Mumbai)"
+      ],
+      "nextSteps": [
+        "Map how an online order travels from a warehouse to your doorstep and where delays happen",
+        "Learn Excel inventory formulas and basic demand forecasting"
+      ],
+      "riasecCode": "ERC"
+    },
+    {
+      "id": "career-54",
+      "title": "Dentist (BDS / MDS)",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 78,
+        "investigative": 84,
+        "artistic": 46,
+        "social": 78,
+        "enterprising": 54,
+        "conventional": 58
+      },
+      "aptitudeProfile": {
+        "numerical": 72,
+        "reasoning": 84,
+        "verbal": 76,
+        "spatial": 90
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "English"
+      ],
+      "eligibility": "Class 12 with PCB and English; NEET-UG qualification required for BDS. Verify with DCI/NTA.",
+      "exams": "NEET-UG (for BDS); NEET-MDS (for postgraduate specialisation). Verify officially.",
+      "courses": [
+        "BDS (Bachelor of Dental Surgery — 5 yrs incl. internship)",
+        "MDS (Master of Dental Surgery)"
+      ],
+      "nextSteps": [
+        "Review NEET-UG cutoffs for government dental colleges",
+        "Shadow a local dentist to observe fine hand-skill procedures"
+      ],
+      "riasecCode": "ISR"
+    },
+    {
+      "id": "career-55",
+      "title": "Pharmacist & Clinical Pharmacologist",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 64,
+        "investigative": 86,
+        "artistic": 30,
+        "social": 52,
+        "enterprising": 48,
+        "conventional": 84
+      },
+      "aptitudeProfile": {
+        "numerical": 82,
+        "reasoning": 86,
+        "verbal": 72,
+        "spatial": 68
+      },
+      "subjects": [
+        "Chemistry",
+        "Biology / Mathematics",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with PCB or PCM for B.Pharm / Pharm.D; verify with PCI (Pharmacy Council of India).",
+      "exams": "CUET-UG, state pharmacy CETs (MHT-CET, KCET, WBJEE); GPAT & NIPER JEE for M.Pharm. Verify officially.",
+      "courses": [
+        "B.Pharm (4 years)",
+        "Pharm.D (6 years — clinical pharmacy)",
+        "M.Pharm / MS (NIPER)"
+      ],
+      "nextSteps": [
+        "Strengthen Organic & Physical Chemistry—they drive drug formulation",
+        "Explore NIPER and clinical-trial career tracks"
+      ],
+      "riasecCode": "ICR"
+    },
+    {
+      "id": "career-56",
+      "title": "Ayurvedic / Homeopathic Doctor (BAMS / BHMS)",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 60,
+        "investigative": 78,
+        "artistic": 36,
+        "social": 88,
+        "enterprising": 46,
+        "conventional": 58
+      },
+      "aptitudeProfile": {
+        "numerical": 68,
+        "reasoning": 80,
+        "verbal": 82,
+        "spatial": 68
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with PCB and English + NEET-UG qualification; verify with NCISM / NCH / AACCC.",
+      "exams": "NEET-UG + AACCC / State AYUSH Counselling; AIAPGET for MD/MS (AYUSH). Verify officially.",
+      "courses": [
+        "BAMS (Bachelor of Ayurvedic Medicine & Surgery)",
+        "BHMS (Bachelor of Homeopathic Medicine & Surgery)"
+      ],
+      "nextSteps": [
+        "Check official AACCC counselling rules and NCISM/NCH-recognised colleges",
+        "Learn how evidence-based integrative wellness and clinical care work"
+      ],
+      "riasecCode": "SIA"
+    },
+    {
+      "id": "career-57",
+      "title": "Veterinary Doctor (BVSc & AH)",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 86,
+        "investigative": 82,
+        "artistic": 32,
+        "social": 74,
+        "enterprising": 44,
+        "conventional": 52
+      },
+      "aptitudeProfile": {
+        "numerical": 72,
+        "reasoning": 82,
+        "verbal": 72,
+        "spatial": 78
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Physics"
+      ],
+      "eligibility": "Class 12 with PCB and English; NEET-UG required for VCI 15% All-India quota & most state vet universities. Verify with VCI.",
+      "exams": "NEET-UG + VCI Counselling / State Veterinary Entrance Tests. Verify officially.",
+      "courses": [
+        "B.V.Sc. & A.H. (5.5 years incl. internship)",
+        "M.V.Sc. (Veterinary Surgery, Medicine, Wildlife)"
+      ],
+      "nextSteps": [
+        "Volunteer at a local animal shelter or veterinary clinic to test comfort with animals",
+        "Check IVRI Bareilly, TANUVAS, GADVASU, and state veterinary colleges"
+      ],
+      "riasecCode": "RIS"
+    },
+    {
+      "id": "career-58",
+      "title": "Clinical Psychologist & Counsellor",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 34,
+        "investigative": 82,
+        "artistic": 48,
+        "social": 94,
+        "enterprising": 44,
+        "conventional": 56
+      },
+      "aptitudeProfile": {
+        "numerical": 68,
+        "reasoning": 82,
+        "verbal": 92,
+        "spatial": 52
+      },
+      "subjects": [
+        "Psychology",
+        "Biology / Sociology",
+        "English"
+      ],
+      "eligibility": "Class 12 in any stream for B.A./B.Sc. Psychology; RCI-recognised M.Phil/Psy.D/MA Clinical Psychology required to practise as a Clinical Psychologist. Verify with RCI.",
+      "exams": "CUET-UG (B.A./B.Sc. Psychology), CUET-PG, NIMHANS / CIP / RCI-approved entrance exams. Verify officially.",
+      "courses": [
+        "B.A. / B.Sc. (Hons) Psychology",
+        "M.A. / M.Sc. Psychology + RCI-recognised Clinical Training"
+      ],
+      "nextSteps": [
+        "Practise active, non-judgmental listening in everyday conversations",
+        "Read about NIMHANS, TISS, DU, and RCI licensing rules"
+      ],
+      "riasecCode": "SIA"
+    },
+    {
+      "id": "career-59",
+      "title": "Nutritionist & Clinical Dietitian",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 52,
+        "investigative": 76,
+        "artistic": 44,
+        "social": 86,
+        "enterprising": 54,
+        "conventional": 64
+      },
+      "aptitudeProfile": {
+        "numerical": 74,
+        "reasoning": 78,
+        "verbal": 82,
+        "spatial": 54
+      },
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "Home Science / Food & Nutrition"
+      ],
+      "eligibility": "Class 12 with Science (PCB preferred; some Home Science tracks open) for B.Sc. Nutrition & Dietetics; RD exam by IDA for clinical dietitians. Verify officially.",
+      "exams": "CUET-UG (DU Lady Irwin / IHE), university entrance tests; IDA Registered Dietitian (RD) exam later. Verify officially.",
+      "courses": [
+        "B.Sc. in Nutrition & Dietetics / Food Science",
+        "M.Sc. Clinical Nutrition + Hospital Internship"
+      ],
+      "nextSteps": [
+        "Read nutrition labels on 5 packaged foods and calculate added sugar/protein per serving",
+        "Check Indian Dietetic Association (IDA) Registered Dietitian criteria"
+      ],
+      "riasecCode": "SIE"
+    },
+    {
+      "id": "career-60",
+      "title": "Optometrist & Vision Care Specialist",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 74,
+        "investigative": 80,
+        "artistic": 34,
+        "social": 78,
+        "enterprising": 48,
+        "conventional": 70
+      },
+      "aptitudeProfile": {
+        "numerical": 76,
+        "reasoning": 82,
+        "verbal": 72,
+        "spatial": 86
+      },
+      "subjects": [
+        "Biology",
+        "Physics (Optics)",
+        "Chemistry"
+      ],
+      "eligibility": "Class 12 with PCB (or PCM in some institutes) for B.Optom; verify with NCAHP / state allied health councils.",
+      "exams": "AIIMS Paramedical Entrance, CUET-UG, or institute tests (LVPEI / Sankara Nethralaya / Manipal). Verify officially.",
+      "courses": [
+        "Bachelor of Optometry (B.Optom — 4 yrs)",
+        "M.Optom / Fellowship in Low Vision or Contact Lenses"
+      ],
+      "nextSteps": [
+        "Review ray optics (lenses, myopia, hypermetropia) from Class 10–12 Physics",
+        "Check Sankara Nethralaya and L V Prasad Eye Institute programmes"
+      ],
+      "riasecCode": "IRS"
+    },
+    {
+      "id": "career-61",
+      "title": "Biomedical Engineer",
+      "field": "Medical & Healthcare",
+      "profile": {
+        "realistic": 82,
+        "investigative": 90,
+        "artistic": 40,
+        "social": 54,
+        "enterprising": 44,
+        "conventional": 64
+      },
+      "aptitudeProfile": {
+        "numerical": 86,
+        "reasoning": 90,
+        "verbal": 66,
+        "spatial": 86
+      },
+      "subjects": [
+        "Physics",
+        "Mathematics",
+        "Chemistry",
+        "Biology (helpful)"
+      ],
+      "eligibility": "Class 12 with PCM (or PCB+Maths for some institutes) for B.Tech Biomedical Engineering; verify with the official institution.",
+      "exams": "JEE Main, JEE Advanced, state engineering CETs, VITEEE / MET; GATE (BM) for M.Tech. Verify officially.",
+      "courses": [
+        "B.Tech / B.E. in Biomedical Engineering",
+        "M.Tech in Medical Devices / Bioinstrumentation (IITs/NITs)"
+      ],
+      "nextSteps": [
+        "Explore how an ECG, pulse oximeter, or prosthetic hand works using sensors and code",
+        "Check IIT Bombay/Madras/Delhi/Hyderabad biomedical engineering labs"
+      ],
+      "riasecCode": "IRC"
+    }
+  ],
+  "profileMethod": "45 unique RIASEC interest profiles paired with 4-domain aptitude profiles (numerical, reasoning, verbal, spatial) for combined interest + aptitude career matching."
+}

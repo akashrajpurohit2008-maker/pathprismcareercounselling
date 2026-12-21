@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">PathPrism — Explore what comes next</title>
+  <desc id="desc">Career exploration for students after Class 10 or 12.</desc>
+  <defs>
+    <radialGradient id="glow" cx="76%" cy="46%" r="65%">
+      <stop offset="0" stop-color="#17455b"/>
+      <stop offset="1" stop-color="#071a35"/>
+    </radialGradient>
+    <linearGradient id="route" x1="0" x2="1">
+      <stop stop-color="#f6c86b"/>
+      <stop offset=".52" stop-color="#53d2cc"/>
+      <stop offset="1" stop-color="#9ebeff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g fill="none" stroke="#b9e9ef" stroke-opacity=".08">
+    <circle cx="920" cy="320" r="165"/><circle cx="920" cy="320" r="225"/><circle cx="920" cy="320" r="285"/>
+  </g>
+  <path d="M760 320c95 0 115-145 245-145h105M760 320c110 0 140-44 245-44h105M760 320c110 0 140 48 245 48h105M760 320c95 0 115 145 245 145h105" fill="none" stroke="url(#route)" stroke-linecap="round" stroke-width="5" opacity=".8"/>
+  <rect x="72" y="70" width="54" height="54" rx="17" fill="#f06445"/>
+  <path d="m99 79 5 13 13 6-13 5-5 13-5-13-13-5 13-6z" fill="#fff"/>
+  <text x="148" y="108" fill="#f7f4ee" font-family="Arial, sans-serif" font-size="31" font-weight="700">PathPrism</text>
+  <text x="74" y="205" fill="#70d7ce" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3">CAREER GUIDANCE AFTER CLASS 10 OR 12</text>
+  <text x="70" y="316" fill="#fffaf0" font-family="Georgia, serif" font-size="76">A clearer view of</text>
+  <text x="70" y="408" fill="#f6c86b" font-family="Georgia, serif" font-size="76">what comes next.</text>
+  <text x="76" y="490" fill="#d8e4ea" font-family="Arial, sans-serif" font-size="25">Explore possible study and career routes.</text>
+  <text x="76" y="532" fill="#d8e4ea" font-family="Arial, sans-serif" font-size="25">Find practical next steps that feel right for you.</text>
+  <rect x="78" y="566" width="220" height="3" rx="2" fill="#f06445"/>
+</svg>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-template="atlas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#071a35">
+  <meta name="description" content="Review a saved PathPrism career exploration report.">
+  <title>My PathPrism career exploration report</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/cinematic.css">
+  <link rel="stylesheet" href="/css/account-components.css">
+  <link rel="stylesheet" href="/css/report.css">
+  <link rel="stylesheet" href="/css/roadmaps.css">
+  
+</head>
+<body class="report-page">
+  <a class="skip-link" href="#main">Skip to report</a>
+  <header class="report-header">
+    <div class="report-header__row">
+      <a class="report-brand" href="/" aria-label="PathPrism home"><i aria-hidden="true">✦</i>PathPrism</a>
+      <a href="/dashboard.html">My dashboard</a>
+    </div>
+  </header>
+  <main class="report-main" id="main">
+    <p class="report-kicker">Career exploration report</p>
+    <h1 class="report-title">Your next steps, in focus.</h1>
+    <p id="status" role="status" aria-live="polite">Loading your saved assessment…</p>
+    <div id="report" aria-live="polite"></div>
+    <label id="emailConsentLabel" class="email-consent" hidden>
+      <input id="emailConsent" type="checkbox">
+      <span>Email my report to my account address. If I am under 18, my parent or guardian has approved sharing this information.</span>
+    </label>
+    <div class="actions">
+      <button class="button primary" id="emailReport" type="button" hidden disabled>Email my report</button>
+      <button class="button button--secondary" id="printReport" type="button">Print / save as PDF</button>
+      <button class="button button--secondary" id="backHome" type="button">Back to PathPrism</button>
+    </div>
+    <p id="emailStatus" role="status" aria-live="polite"></p>
+    <p class="report-note">This is an informal guidance tool, not a clinical or validated psychometric diagnosis. Discuss your options with a school counsellor. Verify subjects, eligibility and entrance requirements with official institutions.</p>
+  </main>
+  <noscript><p class="report-note">JavaScript is required to load your saved report.</p></noscript>
+  <script src="/site-config.js" defer></script>
+  <script src="/js/roadmaps.js" defer></script>
+  <script src="/js/report.js?v=20261205-print-action" defer></script>
+</body>
+</html>
+
+
+
+

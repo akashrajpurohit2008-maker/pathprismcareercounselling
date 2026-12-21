@@ -1,0 +1,2802 @@
+{
+  "version": "v1",
+  "disclaimer": "College names, average packages, and exam timelines are illustrative historical references for exploration—not placement guarantees. Always verify current eligibility, fees, and cutoffs on official college and exam portals.",
+  "sections": [
+    {
+      "id": "science-tech",
+      "title": "Science & Technology",
+      "shortTitle": "Science & Tech",
+      "eyebrow": "PATHWAY 01 · ENGINEERING, RESEARCH, DESIGN & TECHNICAL TRADES",
+      "summary": "For students drawn to building systems, coding, scientific discovery, product design, or hands-on technical mastery.",
+      "fieldsCovered": [
+        "Engineering & Tech",
+        "Pure Sciences & Research",
+        "Design & Creative",
+        "Vocational & Skill Courses"
+      ],
+      "timeline": [
+        {
+          "stage": "Class 9–10",
+          "focus": "Build rock-solid NCERT Maths & Science fundamentals. Start 1 hands-on habit: basic Python/HTML, Arduino/electronics, or sketching/CAD."
+        },
+        {
+          "stage": "Class 11–12",
+          "focus": "Choose PCM (or PCB/Design electives). Solve previous-year JEE/IAT/UCEED papers under timed conditions while protecting board exam scores."
+        },
+        {
+          "stage": "College (Years 1–4)",
+          "focus": "Join technical clubs, ship 2–3 real projects or lab papers, do summer internships, and build a public GitHub/Behance/research portfolio."
+        },
+        {
+          "stage": "Early Career",
+          "focus": "Specialise in a high-growth subdomain, pursue GATE/M.Tech/PhD or industry certifications, and compound domain depth."
+        }
+      ],
+      "dos": [
+        "Master NCERT concepts before jumping to advanced reference books.",
+        "Build real projects (apps, circuits, science models, design portfolios) — marks open doors, proof-of-work wins offers.",
+        "Keep parallel backups: apply to JEE + state CETs + BITSAT/IAT/UCEED/CUET together.",
+        "Check NIRF rankings, lab infrastructure, and alumni outcomes—not just coaching hype."
+      ],
+      "donts": [
+        "Do not neglect Class 12 board percentages; many top institutes and scholarships enforce 75%+ cutoffs.",
+        "Do not pick a branch solely by current salary headlines without checking your daily interest in its core subjects.",
+        "Do not ignore sleep and mental health during entrance prep; burnout kills exam-day accuracy.",
+        "Do not rely on unverified private college placement claims—verify median packages via NIRF data."
+      ],
+      "counsellorInsights": {
+        "planB": "If top-tier B.Tech seats don’t work out, strong B.Sc. (CS/Data/Physics) + MCA/M.Sc., Polytechnic-to-B.Tech lateral entry, or UCEED/NID design tracks lead to equally strong tech/research careers.",
+        "scholarships": "Check NSP (National Scholarship Portal), INSPIRE (for top 1% Class 12 science scorers / IISERs), AICTE Pragati/Saksham, and institute merit-cum-means fee waivers.",
+        "realityCheck": "Tech and research reward continuous learning. Expect constant problem-solving, debugging, lab iteration, and teamwork—not just solo coding or theory."
+      },
+      "bestColleges": [
+        {
+          "name": "IIT Bombay / IIT Delhi / IIT Madras",
+          "location": "Mumbai, Delhi, Chennai",
+          "avgPackage": "₹18–26 LPA (median/avg varies by branch)",
+          "note": "Flagship engineering, CS, and interdisciplinary design/research."
+        },
+        {
+          "name": "IIIT Hyderabad / BITS Pilani",
+          "location": "Hyderabad, Pilani",
+          "avgPackage": "₹16–24 LPA",
+          "note": "Strong software, AI, and flexible minor/entrepreneurship culture."
+        },
+        {
+          "name": "NIT Trichy / NIT Surathkal / DTU",
+          "location": "Trichy, Surathkal, Delhi",
+          "avgPackage": "₹11–17 LPA",
+          "note": "High-ROI public engineering institutes via JEE Main."
+        },
+        {
+          "name": "IISc Bengaluru / IISER Pune & Kolkata",
+          "location": "Bengaluru, Pune, Kolkata",
+          "avgPackage": "Research stipends + ₹10–18 LPA (industry/PhD tracks)",
+          "note": "Premier pure-science and research institutions."
+        },
+        {
+          "name": "NID Ahmedabad / IIT Bombay IDC",
+          "location": "Ahmedabad, Mumbai",
+          "avgPackage": "₹10–16 LPA",
+          "note": "Top product, UX, and communication design institutes."
+        }
+      ],
+      "entranceExams": [
+        {
+          "name": "JEE Main & JEE Advanced",
+          "level": "National (Engineering)",
+          "timeline": "Jan & Apr (Main); May/Jun (Adv)"
+        },
+        {
+          "name": "BITSAT / VITEEE / State CETs (MHT-CET, KCET, WBJEE)",
+          "level": "Institute / State",
+          "timeline": "Apr–Jun"
+        },
+        {
+          "name": "IISER Aptitude Test (IAT) & NEST",
+          "level": "National (Pure Sciences)",
+          "timeline": "May–Jun"
+        },
+        {
+          "name": "UCEED & NID DAT",
+          "level": "National (Design)",
+          "timeline": "Jan (UCEED / NID Prelims)"
+        },
+        {
+          "name": "CUET-UG & NCVT/Polytechnic CETs",
+          "level": "Central Univ. / Vocational",
+          "timeline": "May–Jul"
+        }
+      ]
+    },
+    {
+      "id": "army-civil",
+      "title": "Army & Civil Services",
+      "shortTitle": "Army & Civil",
+      "eyebrow": "PATHWAY 02 · DEFENCE, GOVERNANCE, POLICY & LAW",
+      "summary": "For students motivated by national service, leadership under pressure, constitutional law, public administration, and structured responsibility.",
+      "fieldsCovered": [
+        "Defence & Government Services",
+        "Law"
+      ],
+      "timeline": [
+        {
+          "stage": "Class 9–10",
+          "focus": "Read NCERT History, Geography, Polity, and Economics carefully. Build daily physical stamina (running, push-ups, swimming) and newspaper reading."
+        },
+        {
+          "stage": "Class 11–12",
+          "focus": "Target UPSC NDA/NA (PCM for Air Force/Navy; any stream for Army) or CLAT/AILET for 5-year Law. Practise mock SSB group discussions and current affairs."
+        },
+        {
+          "stage": "College / Academy",
+          "focus": "NDA/INA training or a strong Bachelor’s degree (B.A./B.Sc./B.Tech/LL.B.) with NCC, debate, and leadership roles. Prepare CDS/AFCAT or UPSC CSE."
+        },
+        {
+          "stage": "Early Career",
+          "focus": "Commissioned Officer service, Judicial/Legal practice, or Civil Services probation (LBSNAA/SVPNPA) with structured postings and lifelong impact."
+        }
+      ],
+      "dos": [
+        "Build genuine Officer-Like Qualities (OLQs): initiative, team spirit, integrity, and calm decision-making—SSB spots coached fake answers immediately.",
+        "Read NCERTs (Class 6–12) thoroughly; they are the backbone of NDA, CDS, and UPSC Civil Services.",
+        "Maintain medical fitness early (vision, BMI, posture, endurance) and check official UPSC/service medical standards.",
+        "Keep a strong graduation degree as your foundation if aiming for UPSC CSE or CDS."
+      ],
+      "donts": [
+        "Do not treat UPSC CSE as your only life plan without a solid undergraduate degree or backup skill.",
+        "Do not rely on rote current-affairs magazines without understanding underlying constitutional and economic concepts.",
+        "Do not ignore English comprehension and clear spoken articulation—they matter in SSB, CLAT, and UPSC interviews.",
+        "Do not fall for unverified \"guaranteed SSB/UPSC\" coaching promises."
+      ],
+      "counsellorInsights": {
+        "planB": "Pair NDA/Civil Services preparation with a high-utility degree (B.A. LL.B. via CLAT, Economics/Polity, or B.Tech). This opens legal, policy, CAPF, State PSC, RBI/SEBI, and corporate governance careers.",
+        "scholarships": "NDA & INA cadets receive full government-funded training plus a monthly stipend; NLUs and central universities offer merit-cum-means and state category scholarships.",
+        "realityCheck": "Defence and civil services offer unmatched honour, stability, and public impact—alongside transfers, field postings, high accountability, and intense selection ratios."
+      },
+      "bestColleges": [
+        {
+          "name": "National Defence Academy (NDA), Khadakwasla",
+          "location": "Pune",
+          "avgPackage": "Stipend during training; Level 10 Officer Pay (~₹10–14 LPA+ CTC incl. MSP & allowances)",
+          "note": "Tri-service academy after Class 12 via UPSC NDA."
+        },
+        {
+          "name": "IMA Dehradun / INA Ezhimala / AFA Dundigal",
+          "location": "Dehradun, Kerala, Hyderabad",
+          "avgPackage": "Level 10 Officer Pay (~₹10–15 LPA+ CTC + perks)",
+          "note": "Commissioning academies via CDS / AFCAT / Technical entries."
+        },
+        {
+          "name": "NLSIU Bengaluru / NALSAR Hyderabad / NLU Delhi",
+          "location": "Bengaluru, Hyderabad, Delhi",
+          "avgPackage": "₹14–19 LPA (law firms); strong judicial & policy pipelines",
+          "note": "Premier law universities via CLAT / AILET."
+        },
+        {
+          "name": "St. Stephen’s / Hindu College / Miranda House (DU) & JNU",
+          "location": "New Delhi",
+          "avgPackage": "₹7–12 LPA (campus) + top UPSC CSE/policy alumni base",
+          "note": "Strong humanities & social-science foundations via CUET-UG."
+        },
+        {
+          "name": "National Fire Service College (NFSC)",
+          "location": "Nagpur",
+          "avgPackage": "₹6–11 LPA (PSU/Govt fire & safety officer roles)",
+          "note": "Premier institute for emergency & fire safety engineering."
+        }
+      ],
+      "entranceExams": [
+        {
+          "name": "UPSC NDA & NA + SSB Interview",
+          "level": "National (After Class 12)",
+          "timeline": "Apr & Sep"
+        },
+        {
+          "name": "UPSC CDS / AFCAT + SSB/AFSB",
+          "level": "National (Graduates)",
+          "timeline": "Feb/Apr & Aug/Sep"
+        },
+        {
+          "name": "UPSC Civil Services Examination (CSE) & State PSCs",
+          "level": "National / State (Graduates)",
+          "timeline": "May–Jun (Prelims)"
+        },
+        {
+          "name": "CLAT & AILET",
+          "level": "National (5-Year LL.B.)",
+          "timeline": "Dec"
+        },
+        {
+          "name": "CUET-UG (Humanities / Policy / Law)",
+          "level": "National",
+          "timeline": "May–Jun"
+        }
+      ]
+    },
+    {
+      "id": "commerce-finance",
+      "title": "Commerce & Finance",
+      "shortTitle": "Commerce & Finance",
+      "eyebrow": "PATHWAY 03 · ACCOUNTING, MARKETS, ECONOMICS & MANAGEMENT",
+      "summary": "For students interested in how businesses grow, financial markets, accounting, economics, analytics, and entrepreneurship.",
+      "fieldsCovered": [
+        "Commerce & Finance"
+      ],
+      "timeline": [
+        {
+          "stage": "Class 9–10",
+          "focus": "Build sharp mental arithmetic, percentages, ratios, and clear business writing. Track household or school club budgets."
+        },
+        {
+          "stage": "Class 11–12",
+          "focus": "Take Mathematics/Applied Maths alongside Accountancy, Economics, and Business Studies—Maths keeps Economics Hons and IIMs open!"
+        },
+        {
+          "stage": "College / Articleship",
+          "focus": "Target top DU/commerce/IPM colleges or CA/CMA/CS levels. Do finance/consulting internships and master Excel, SQL, and financial modelling."
+        },
+        {
+          "stage": "Early Career",
+          "focus": "Clear professional credentials (CA/CFA/MBA) or grow in corporate finance, FP&A, investment analysis, or venture building."
+        }
+      ],
+      "dos": [
+        "Keep Mathematics in Class 11–12—it is mandatory for Economics (Hons) at DU and huge for Finance & Analytics.",
+        "Pair a regular degree (B.Com/BBA/BA Econ) with practical tools: Excel, Power BI, SQL, and financial statement reading.",
+        "Start reading annual reports and RBI/SEBI/economic summaries to connect textbook theory to real markets.",
+        "For CA/CS/CMA, respect the articleship/practical training—it builds real-world judgement."
+      ],
+      "donts": [
+        "Do not drop Maths in Class 11 assuming Commerce doesn’t need it; it closes top Economics and Quantitative Finance doors.",
+        "Do not chase stock-trading tips or \"get rich quick\" schemes; learn fundamental valuation and risk management first.",
+        "Do not rely only on a generic B.Com without internships, communication skills, or a professional/analytical add-on.",
+        "Do not underestimate verbal & reading skills—IPMAT, CAT, and client advisory depend heavily on them."
+      ],
+      "counsellorInsights": {
+        "planB": "If CA/IPMAT takes longer or doesn’t click, strong B.Com/BBA + MBA (via CAT/XAT), CFA + Financial Analytics, or Government Banking/Regulatory exams (RBI Grade B, SEBI) offer rewarding paths.",
+        "scholarships": "ICAI provides merit and need-based scholarships for CA students; IIMs and top private universities offer need-based financial aid.",
+        "realityCheck": "Finance and management offer high upward mobility, but expect deadline pressure (quarter-ends, tax filings, deal cycles) and constant numerical accuracy."
+      },
+      "bestColleges": [
+        {
+          "name": "SRCC / St. Stephen’s / Hindu / Hansraj (DU)",
+          "location": "New Delhi",
+          "avgPackage": "₹9–13 LPA (highest ₹30+ LPA)",
+          "note": "Premier B.Com (Hons) & B.A. Economics (Hons) via CUET-UG."
+        },
+        {
+          "name": "IIM Indore / IIM Rohtak / IIM Ranchi (IPM)",
+          "location": "Indore, Rohtak, Ranchi",
+          "avgPackage": "₹20–26 LPA (after 5-year IPM)",
+          "note": "Direct 5-year Integrated Management right after Class 12."
+        },
+        {
+          "name": "Shaheed Sukhdev College of Business Studies (SSCBS)",
+          "location": "New Delhi",
+          "avgPackage": "₹9–12 LPA",
+          "note": "India’s top undergraduate BMS/BBA-FIA college."
+        },
+        {
+          "name": "St. Xavier’s Mumbai / NMIMS / Christ University",
+          "location": "Mumbai, Bengaluru",
+          "avgPackage": "₹6–10 LPA",
+          "note": "Strong industry-connected commerce, finance, and management degrees."
+        },
+        {
+          "name": "ICAI (Chartered Accountancy) + Ignou/Regular B.Com",
+          "location": "Pan-India",
+          "avgPackage": "₹9–14 LPA (fresh CA; ₹20+ LPA top rankers)",
+          "note": "High-ROI professional qualification with low tuition cost."
+        }
+      ],
+      "entranceExams": [
+        {
+          "name": "CUET-UG (DU & Central Universities)",
+          "level": "National",
+          "timeline": "May–Jun"
+        },
+        {
+          "name": "IPMAT (Indore / Rohtak) & JIPMAT",
+          "level": "National (IIM 5-Year)",
+          "timeline": "May"
+        },
+        {
+          "name": "ICAI CA Foundation / ICSI CSEET / ICMAI",
+          "level": "Professional Body",
+          "timeline": "Jan / May / Sep"
+        },
+        {
+          "name": "NPAT (NMIMS) / SET (Symbiosis) / St. Xavier’s Test",
+          "level": "University",
+          "timeline": "Apr–May"
+        },
+        {
+          "name": "CAT / XAT / CFA (Post-Grad / Career)",
+          "level": "Graduate",
+          "timeline": "Nov–Jan"
+        }
+      ]
+    },
+    {
+      "id": "medical-healthcare",
+      "title": "Medical & Healthcare",
+      "shortTitle": "Medical & Health",
+      "eyebrow": "PATHWAY 04 · MEDICINE, NURSING, ALLIED HEALTH & PUBLIC HEALTH",
+      "summary": "For students passionate about human biology, patient care, diagnostics, rehabilitation, and community health.",
+      "fieldsCovered": [
+        "Medical & Healthcare"
+      ],
+      "timeline": [
+        {
+          "stage": "Class 9–10",
+          "focus": "Build deep curiosity in NCERT Science (especially human physiology, cell biology, and chemistry). Practise diagram-based recall."
+        },
+        {
+          "stage": "Class 11–12",
+          "focus": "Take PCB (+ English). Master NCERT Biology line-by-line alongside Physics & Chemistry numericals for NEET-UG."
+        },
+        {
+          "stage": "College / Clinicals",
+          "focus": "Complete MBBS (5.5 yrs incl. internship) or B.Sc. Nursing/BPT/BMLT/BPH (3–4.5 yrs) with hands-on hospital postings."
+        },
+        {
+          "stage": "Early Career",
+          "focus": "Appear for INI-CET / NEET-PG / NExT for specialisation, or enter hospital care, diagnostic labs, sports rehab, or public health."
+        }
+      ],
+      "dos": [
+        "Treat NCERT Biology and Chemistry as your primary bible for NEET-UG; revise them multiple times.",
+        "Explore the full healthcare ecosystem beyond MBBS: Nursing, Physiotherapy (BPT), Medical Lab Tech (BMLT), and Public Health are vital and growing.",
+        "Verify NMC / INC / NCAHP recognition of any medical or allied health college before paying fees.",
+        "Develop empathy, patience, and stamina—healthcare is a human-first calling."
+      ],
+      "donts": [
+        "Do not take multiple endless drop years without a structured backup degree (like B.Sc. Nursing, BPT, Biotech, or BMLT).",
+        "Do not ignore Physics in PCB; Physics often decides top government medical college ranks in NEET-UG.",
+        "Do not choose unrecognised overseas MBBS colleges without checking NMC FMGL regulations and licensing pass rates.",
+        "Do not confuse medical degrees with quick high-salary shortcuts—clinical training takes years of dedication."
+      ],
+      "counsellorInsights": {
+        "planB": "If government MBBS cutoffs are missed and private fees are prohibitive, B.Sc. Nursing (AIIMS/central), BPT (Physiotherapy), BMLT, B.Pharm, or IISER Biotechnology offer respected, high-demand healthcare careers.",
+        "scholarships": "AFMC Pune offers zero-tuition MBBS with service bond; AIIMS/central government colleges have very low fees (~₹6,000–₹15,000/yr); check state merit scholarships.",
+        "realityCheck": "Healthcare brings deep human fulfillment and job security, alongside long study hours, night shifts during residency, and emotional resilience."
+      },
+      "bestColleges": [
+        {
+          "name": "AIIMS New Delhi & Regional AIIMS",
+          "location": "New Delhi & Pan-India",
+          "avgPackage": "Junior Resident stipend ₹90k+/mo; MD/MS ₹18–30 LPA+ post-PG",
+          "note": "Ultra-low tuition (~₹6,000 total) and India’s top clinical exposure."
+        },
+        {
+          "name": "CMC Vellore / JIPMER Puducherry",
+          "location": "Vellore, Puducherry",
+          "avgPackage": "Strong clinical residency & ₹12–24 LPA+ post-specialisation",
+          "note": "Renowned for patient care, ethics, and research."
+        },
+        {
+          "name": "AFMC Pune / MAMC & VMMC New Delhi",
+          "location": "Pune, New Delhi",
+          "avgPackage": "AFMC: Level 10 Medical Officer pay; MAMC: top PG selection",
+          "note": "Premier government medical colleges via NEET-UG."
+        },
+        {
+          "name": "AIIMS College of Nursing / RAK / CMC Nursing",
+          "location": "New Delhi, Vellore",
+          "avgPackage": "₹5–9 LPA (India); ₹25–45 LPA+ with international licensing",
+          "note": "High global and domestic demand for B.Sc. Nursing."
+        },
+        {
+          "name": "MAHE Manipal / PGIMER / NIPER / TISS (Allied & Public Health)",
+          "location": "Manipal, Chandigarh, Mumbai",
+          "avgPackage": "₹5–12 LPA (BPT/BMLT/MPH)",
+          "note": "Leading allied health, rehab, and public health programmes."
+        }
+      ],
+      "entranceExams": [
+        {
+          "name": "NEET-UG (NTA)",
+          "level": "National (MBBS, BDS, AYUSH, Nursing)",
+          "timeline": "May"
+        },
+        {
+          "name": "AIIMS B.Sc. Nursing & Paramedical Entrance",
+          "level": "National",
+          "timeline": "Jun"
+        },
+        {
+          "name": "CUET-UG (BPT, BMLT, Biotech, Public Health)",
+          "level": "National",
+          "timeline": "May–Jun"
+        },
+        {
+          "name": "INI-CET / NEET-PG / NExT",
+          "level": "Post-Graduate Medical",
+          "timeline": "Post-MBBS"
+        }
+      ]
+    }
+  ],
+  "careerRoadmaps": {
+    "career-1": {
+      "careerId": "career-1",
+      "title": "Software developer",
+      "field": "Engineering & Tech",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Data Structures & Algorithms (arrays, trees, graphs)",
+        "Discrete Mathematics & Logic",
+        "Operating Systems, Networks & Databases (SQL)",
+        "Version Control (Git) & Clean System Design"
+      ],
+      "domains": [
+        {
+          "name": "Web & Mobile Engineering",
+          "subdomains": [
+            "Frontend (React/TypeScript)",
+            "Backend APIs & Microservices",
+            "Android / iOS / Cross-platform"
+          ]
+        },
+        {
+          "name": "AI, Data & Cloud",
+          "subdomains": [
+            "Machine Learning & LLMs",
+            "Cloud & DevOps (AWS/Docker/K8s)",
+            "Site Reliability Engineering"
+          ]
+        }
+      ],
+      "starterProject": "Build and deploy a small full-stack web app (like a student study planner) with GitHub version control.",
+      "dos": [
+        "Write clean, readable code and solve problems step-by-step on paper first.",
+        "Contribute to open-source or build 2–3 deployed projects before graduating."
+      ],
+      "donts": [
+        "Do not just copy-paste tutorials without understanding why the code works.",
+        "Do not skip fundamentals like complexity, databases, and networking."
+      ]
+    },
+    "career-2": {
+      "careerId": "career-2",
+      "title": "Civil engineer",
+      "field": "Engineering & Tech",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Engineering Mechanics & Strength of Materials",
+        "Structural Analysis & Concrete/Steel Design",
+        "Surveying, Geotechnics & Fluid Mechanics",
+        "AutoCAD / BIM & Quantity Estimation"
+      ],
+      "domains": [
+        {
+          "name": "Infrastructure & Structures",
+          "subdomains": [
+            "Structural Engineering",
+            "Transportation & Highways",
+            "Bridge & Tunnel Design"
+          ]
+        },
+        {
+          "name": "Sustainability & Water",
+          "subdomains": [
+            "Geotechnical Engineering",
+            "Water Resources & Smart Cities",
+            "Construction Management"
+          ]
+        }
+      ],
+      "starterProject": "Sketch a scaled floor plan of your home or school classroom and calculate material area estimates.",
+      "dos": [
+        "Master spatial geometry, trigonometry, and physics mechanics early.",
+        "Seek site-visit internships during college to connect drawings to real construction."
+      ],
+      "donts": [
+        "Do not treat civil engineering as purely desk work—site supervision is crucial early on.",
+        "Do not ignore modern BIM/CAD software skills."
+      ]
+    },
+    "career-3": {
+      "careerId": "career-3",
+      "title": "Data analyst",
+      "field": "Engineering & Tech",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Probability, Statistics & Hypothesis Testing",
+        "SQL & Relational Data Modelling",
+        "Spreadsheet Modelling & Data Visualisation",
+        "Python/R Data Cleaning & Storytelling"
+      ],
+      "domains": [
+        {
+          "name": "Business & Product Analytics",
+          "subdomains": [
+            "Marketing & Growth Analytics",
+            "Product Funnel Metrics",
+            "Operations & Supply Chain BI"
+          ]
+        },
+        {
+          "name": "Quantitative & Risk Analytics",
+          "subdomains": [
+            "Financial Data Analytics",
+            "Healthcare Outcomes Data",
+            "Data Engineering Pipelines"
+          ]
+        }
+      ],
+      "starterProject": "Download a public Indian dataset (e.g. weather or cricket/education stats) and build a 3-chart insight report.",
+      "dos": [
+        "Focus on asking the right business question before making charts.",
+        "Become fluent in SQL and Excel—they power 80% of real analyst jobs."
+      ],
+      "donts": [
+        "Do not jump straight to deep learning before mastering averages, distributions, and data cleaning.",
+        "Do not present charts without clear takeaways."
+      ]
+    },
+    "career-4": {
+      "careerId": "career-4",
+      "title": "Cybersecurity analyst",
+      "field": "Engineering & Tech",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Computer Networks (TCP/IP, DNS, HTTP/TLS)",
+        "Linux & Windows Internals",
+        "Cryptography Basics & Authentication",
+        "OWASP Web Vulnerabilities & Threat Modelling"
+      ],
+      "domains": [
+        {
+          "name": "Defensive Security",
+          "subdomains": [
+            "SOC Analyst & Incident Response",
+            "Cloud & Network Security",
+            "Digital Forensics"
+          ]
+        },
+        {
+          "name": "Offensive & Governance",
+          "subdomains": [
+            "Ethical Hacking / Pentesting",
+            "AppSec",
+            "GRC & Data Privacy"
+          ]
+        }
+      ],
+      "starterProject": "Set up a safe home virtual lab and practise defensive log analysis and secure password/2FA audits.",
+      "dos": [
+        "Learn networking and operating systems deeply—security sits on top of them.",
+        "Only practise ethical testing in authorised labs (TryHackMe/Hack The Box)."
+      ],
+      "donts": [
+        "Never test tools on real websites or school networks without explicit written permission.",
+        "Do not skip programming—scripting automates security work."
+      ]
+    },
+    "career-5": {
+      "careerId": "career-5",
+      "title": "Mechanical engineer",
+      "field": "Engineering & Tech",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Classical Mechanics, Thermodynamics & Heat Transfer",
+        "Fluid Mechanics & Manufacturing Processes",
+        "CAD/CAM & 3D Engineering Drawing",
+        "Mechatronics, Control Systems & EV Powertrains"
+      ],
+      "domains": [
+        {
+          "name": "Core & Mobility",
+          "subdomains": [
+            "Automotive & EV Engineering",
+            "Aerospace & Propulsion",
+            "HVAC & Thermal Systems"
+          ]
+        },
+        {
+          "name": "Automation & Robotics",
+          "subdomains": [
+            "Robotics & Mechatronics",
+            "Precision Manufacturing / 3D Printing",
+            "Industrial Automation"
+          ]
+        }
+      ],
+      "starterProject": "Design a simple 3D-printable bracket or gear mechanism in free CAD software (like Onshape/Fusion).",
+      "dos": [
+        "Combine core physics/maths with CAD and basic embedded electronics (Arduino/ROS).",
+        "Look into EV, robotics, and aerospace labs for modern mechanical growth."
+      ],
+      "donts": [
+        "Do not ignore coding—modern mechanical engineers use Python/MATLAB daily.",
+        "Do not neglect workshop and hands-on prototyping."
+      ]
+    },
+    "career-6": {
+      "careerId": "career-6",
+      "title": "Doctor",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Human Anatomy, Physiology & Biochemistry",
+        "Pathology, Pharmacology & Microbiology",
+        "Clinical History-Taking & Diagnostic Reasoning",
+        "Medical Ethics & Patient Communication"
+      ],
+      "domains": [
+        {
+          "name": "Medicine & Primary Care",
+          "subdomains": [
+            "Internal Medicine",
+            "Paediatrics",
+            "Dermatology & Psychiatry"
+          ]
+        },
+        {
+          "name": "Surgery & Diagnostics",
+          "subdomains": [
+            "General & Orthopaedic Surgery",
+            "Radiology & Nuclear Medicine",
+            "Emergency & Critical Care"
+          ]
+        }
+      ],
+      "starterProject": "Read an NCERT Biology chapter on human physiology and explain one organ system to a family member without jargon.",
+      "dos": [
+        "Master NCERT Biology, Chemistry, and Physics problem-solving for NEET-UG.",
+        "Build emotional resilience and steady study habits for the long clinical journey."
+      ],
+      "donts": [
+        "Do not neglect Physics in NEET prep.",
+        "Do not treat MBBS as the finish line—plan for PG specialisation and lifelong learning."
+      ]
+    },
+    "career-7": {
+      "careerId": "career-7",
+      "title": "Nurse",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Anatomy, Physiology & Microbiology",
+        "Medical-Surgical Nursing & Pharmacology",
+        "Patient Monitoring, Triage & Infection Control",
+        "Compassionate Bedside Communication"
+      ],
+      "domains": [
+        {
+          "name": "Hospital & Critical Care",
+          "subdomains": [
+            "ICU & Emergency Nursing",
+            "Operation Theatre Nursing",
+            "Oncology / Cardiac Care"
+          ]
+        },
+        {
+          "name": "Community & Leadership",
+          "subdomains": [
+            "Midwifery & Maternal Care",
+            "Nurse Educator",
+            "International Clinical Nursing"
+          ]
+        }
+      ],
+      "starterProject": "Complete a certified basic first-aid / CPR workshop and learn how vital signs (BP, pulse, SpO2) are measured.",
+      "dos": [
+        "Choose INC-recognised B.Sc. Nursing programmes for strong domestic and global career mobility.",
+        "Practise calm communication under pressure."
+      ],
+      "donts": [
+        "Do not underestimate the clinical skill and leadership required of modern nurses.",
+        "Do not skip checking state/central nursing council recognition."
+      ]
+    },
+    "career-8": {
+      "careerId": "career-8",
+      "title": "Physiotherapist",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Musculoskeletal Anatomy & Kinesiology",
+        "Biomechanics & Exercise Physiology",
+        "Neurological & Cardiopulmonary Rehab",
+        "Manual Therapy & Electrotherapy"
+      ],
+      "domains": [
+        {
+          "name": "Clinical Rehabilitation",
+          "subdomains": [
+            "Orthopaedic & Post-Surgery Rehab",
+            "Neuro-Physiotherapy",
+            "Paediatric & Geriatric Care"
+          ]
+        },
+        {
+          "name": "Sports & Performance",
+          "subdomains": [
+            "Sports Injury Prevention",
+            "Athlete Conditioning",
+            "Ergonomics Consulting"
+          ]
+        }
+      ],
+      "starterProject": "Study basic joint movements (flexion, extension, rotation) and design a 10-minute desk-posture routine.",
+      "dos": [
+        "Shadow a licensed physiotherapist in a clinic or sports academy to see daily hands-on care.",
+        "Combine strong anatomy with empathetic patient coaching."
+      ],
+      "donts": [
+        "Do not treat physiotherapy as simple massage—it is evidence-based movement medicine.",
+        "Do not pick unaccredited short diploma courses over a recognised BPT degree."
+      ]
+    },
+    "career-9": {
+      "careerId": "career-9",
+      "title": "Public health worker",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Epidemiology & Disease Surveillance",
+        "Biostatistics & Survey Design",
+        "Environmental Health & Sanitation",
+        "Health Policy & Community Outreach"
+      ],
+      "domains": [
+        {
+          "name": "Research & Data",
+          "subdomains": [
+            "Epidemiology",
+            "Biostatistics",
+            "Global Health Monitoring"
+          ]
+        },
+        {
+          "name": "Policy & Programmes",
+          "subdomains": [
+            "Health Systems Management",
+            "Maternal & Nutrition Programmes",
+            "Health Communication"
+          ]
+        }
+      ],
+      "starterProject": "Pick one public health topic (like dengue prevention or vaccination) and design a clear 1-page awareness poster.",
+      "dos": [
+        "Build both biology understanding and quantitative data skills.",
+        "Look into ICMR, WHO, state health missions, and NGO fellowships."
+      ],
+      "donts": [
+        "Do not ignore statistics—public health decisions depend on population data.",
+        "Do not assume public health is only for doctors; analysts and managers are key."
+      ]
+    },
+    "career-10": {
+      "careerId": "career-10",
+      "title": "Medical laboratory technologist",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Haematology, Clinical Biochemistry & Microbiology",
+        "Pathology Sample Handling & Biosafety",
+        "Lab Instrumentation & Quality Control",
+        "Accurate Diagnostic Reporting"
+      ],
+      "domains": [
+        {
+          "name": "Diagnostic Labs",
+          "subdomains": [
+            "Clinical Biochemistry",
+            "Histopathology & Cytology",
+            "Microbiology & Molecular Diagnostics"
+          ]
+        },
+        {
+          "name": "Blood Bank & Research",
+          "subdomains": [
+            "Blood Transfusion Services",
+            "Genetic / PCR Testing",
+            "Lab Quality Assurance"
+          ]
+        }
+      ],
+      "starterProject": "Document a school chemistry or biology lab experiment with strict step-by-step error checks.",
+      "dos": [
+        "Choose a recognised 3–4 year BMLT degree over unverified short certificates for better hospital growth.",
+        "Be meticulous about hygiene and calibration."
+      ],
+      "donts": [
+        "Do not cut corners on sample labelling or biosafety.",
+        "Do not overlook molecular biology/PCR skills—they are in high demand."
+      ]
+    },
+    "career-11": {
+      "careerId": "career-11",
+      "title": "Accountant",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Financial Accounting & Balance Sheets",
+        "Cost & Management Accounting",
+        "Direct/Indirect Taxation (GST, Income Tax)",
+        "Auditing Standards & Corporate Law"
+      ],
+      "domains": [
+        {
+          "name": "Practice & Assurance",
+          "subdomains": [
+            "Statutory Audit",
+            "Tax Advisory & GST",
+            "Forensic Accounting"
+          ]
+        },
+        {
+          "name": "Corporate Finance",
+          "subdomains": [
+            "Financial Controller",
+            "Internal Audit & Risk",
+            "Treasury & Compliance"
+          ]
+        }
+      ],
+      "starterProject": "Track 30 days of personal or family expenses in a categorised spreadsheet with a simple monthly summary.",
+      "dos": [
+        "Build rock-solid Class 11–12 Accountancy fundamentals and speed with accuracy.",
+        "Use CA articleship to learn real client industries, not just exam prep."
+      ],
+      "donts": [
+        "Do not memorise journal entries mechanically—understand why each debit/credit happens.",
+        "Do not neglect communication and Excel skills."
+      ]
+    },
+    "career-12": {
+      "careerId": "career-12",
+      "title": "Financial analyst",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Corporate Finance & Time Value of Money",
+        "Financial Statement & Ratio Analysis",
+        "Valuation (DCF, Multiples) & Portfolio Risk",
+        "Excel Modelling & Macroeconomic Indicators"
+      ],
+      "domains": [
+        {
+          "name": "Investments & Markets",
+          "subdomains": [
+            "Equity Research",
+            "Investment Banking",
+            "Asset & Wealth Management"
+          ]
+        },
+        {
+          "name": "Corporate & Risk",
+          "subdomains": [
+            "FP&A (Financial Planning & Analysis)",
+            "Credit Risk Analysis",
+            "FinTech Strategy"
+          ]
+        }
+      ],
+      "starterProject": "Pick one listed Indian company, read its latest annual report summary, and compare its 3-year revenue and profit.",
+      "dos": [
+        "Keep Mathematics in Class 11–12 and build strong Excel + statistics fluency.",
+        "Consider CFA or an MBA alongside strong internships."
+      ],
+      "donts": [
+        "Do not confuse financial analysis with short-term speculative trading.",
+        "Do not ignore accounting—you cannot value what you cannot read."
+      ]
+    },
+    "career-13": {
+      "careerId": "career-13",
+      "title": "Business manager",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Organisational Behaviour & Operations",
+        "Marketing Strategy & Consumer Insight",
+        "Managerial Economics & Accounting",
+        "Structured Communication & Negotiation"
+      ],
+      "domains": [
+        {
+          "name": "Strategy & Growth",
+          "subdomains": [
+            "Management Consulting",
+            "Product & Brand Management",
+            "Business Development"
+          ]
+        },
+        {
+          "name": "Operations & People",
+          "subdomains": [
+            "Supply Chain & Operations",
+            "Human Resources",
+            "General Management"
+          ]
+        }
+      ],
+      "starterProject": "Lead a school event or club drive with a written budget, task owner list, and post-event review.",
+      "dos": [
+        "Take leadership roles in school/college clubs and learn to work across diverse teams.",
+        "Develop strong quantitative + verbal skills for IPMAT/CAT."
+      ],
+      "donts": [
+        "Do not rely on buzzwords—good managers solve concrete bottlenecks.",
+        "Do not skip internships during undergraduate summers."
+      ]
+    },
+    "career-14": {
+      "careerId": "career-14",
+      "title": "Economist",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Microeconomics & Macroeconomics",
+        "Calculus, Linear Algebra & Econometrics",
+        "Public Finance & Monetary Policy",
+        "Statistical Data Analysis (R/Stata/Python)"
+      ],
+      "domains": [
+        {
+          "name": "Policy & Research",
+          "subdomains": [
+            "Central Banking (RBI) & Fiscal Policy",
+            "Development Economics",
+            "Think Tanks & Global Agencies"
+          ]
+        },
+        {
+          "name": "Industry & Markets",
+          "subdomains": [
+            "Macroeconomic Forecasting",
+            "Competition & Antitrust Economics",
+            "Pricing Strategy"
+          ]
+        }
+      ],
+      "starterProject": "Write a 500-word explanation of how a change in fuel prices or interest rates affects households and small shops.",
+      "dos": [
+        "Keep Mathematics in Class 11–12—top Economics Hons programmes require it.",
+        "Learn econometrics and coding (R/Python) early."
+      ],
+      "donts": [
+        "Do not treat Economics as pure essay writing—modern economics is deeply quantitative.",
+        "Do not ignore real-world RBI/Budget data."
+      ]
+    },
+    "career-15": {
+      "careerId": "career-15",
+      "title": "Entrepreneur",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Customer Discovery & Problem Validation",
+        "Unit Economics, Cash Flow & Pricing",
+        "Go-To-Market, Sales & Storytelling",
+        "Team Building & Legal/Compliance Basics"
+      ],
+      "domains": [
+        {
+          "name": "Venture Types",
+          "subdomains": [
+            "Tech & SaaS Startups",
+            "D2C / Consumer Brands",
+            "Social Enterprises"
+          ]
+        },
+        {
+          "name": "Growth & Ecosystem",
+          "subdomains": [
+            "Small & Family Business Modernisation",
+            "Venture Capital / Incubators",
+            "Product-Led Growth"
+          ]
+        }
+      ],
+      "starterProject": "Spot a small campus/neighbourhood pain point, interview 10 people about it, and test a low-cost pilot.",
+      "dos": [
+        "Learn a core craft (coding, design, sales, or finance) first—founders who can build/sell survive.",
+        "Talk to real users before building anything big."
+      ],
+      "donts": [
+        "Do not confuse raising funding with building a profitable business.",
+        "Do not skip learning basic accounting and unit economics."
+      ]
+    },
+    "career-16": {
+      "careerId": "career-16",
+      "title": "Biologist",
+      "field": "Pure Sciences & Research",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Cell & Molecular Biology, Genetics",
+        "Evolution, Ecology & Biodiversity",
+        "Biochemistry & Experimental Design",
+        "Statistical Analysis of Lab/Field Data"
+      ],
+      "domains": [
+        {
+          "name": "Lab & Biotech",
+          "subdomains": [
+            "Genetics & Genomics",
+            "Microbiology & Immunology",
+            "Bioinformatics"
+          ]
+        },
+        {
+          "name": "Field & Conservation",
+          "subdomains": [
+            "Wildlife Ecology",
+            "Marine Biology",
+            "Agricultural Science"
+          ]
+        }
+      ],
+      "starterProject": "Document local plant/bird biodiversity or run a controlled seed-germination experiment with variables logged.",
+      "dos": [
+        "Pair biology with chemistry, statistics, and basic Python/R for bioinformatics.",
+        "Apply for summer research fellowships (IASc/IISERs)."
+      ],
+      "donts": [
+        "Do not treat biology as pure memorisation—focus on experimental logic.",
+        "Do not overlook interdisciplinary computational biology."
+      ]
+    },
+    "career-17": {
+      "careerId": "career-17",
+      "title": "Chemist",
+      "field": "Pure Sciences & Research",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Organic, Inorganic & Physical Chemistry",
+        "Thermodynamics & Reaction Kinetics",
+        "Spectroscopy & Analytical Techniques",
+        "Lab Safety & Stoichiometric Precision"
+      ],
+      "domains": [
+        {
+          "name": "Research & Pharma",
+          "subdomains": [
+            "Medicinal & Pharmaceutical Chemistry",
+            "Polymer & Materials Science",
+            "Catalysis"
+          ]
+        },
+        {
+          "name": "Industry & Quality",
+          "subdomains": [
+            "Analytical Quality Control",
+            "Petrochemicals & Battery Materials",
+            "Green Chemistry"
+          ]
+        }
+      ],
+      "starterProject": "Map out the everyday chemistry behind water purification, batteries, or food preservation.",
+      "dos": [
+        "Build strong Maths alongside Chemistry if considering Chemical Engineering or Physical Chemistry.",
+        "Practise careful lab documentation."
+      ],
+      "donts": [
+        "Do not neglect safety protocols in lab work.",
+        "Do not skip quantitative physical chemistry."
+      ]
+    },
+    "career-18": {
+      "careerId": "career-18",
+      "title": "Physicist",
+      "field": "Pure Sciences & Research",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Classical Mechanics & Electromagnetism",
+        "Calculus, Differential Equations & Linear Algebra",
+        "Quantum Mechanics & Optics",
+        "Computational Simulation (Python/C++)"
+      ],
+      "domains": [
+        {
+          "name": "Fundamental & Space",
+          "subdomains": [
+            "Astrophysics & Space Tech (ISRO/IIST)",
+            "Quantum Computing & Optics",
+            "High-Energy / Condensed Matter"
+          ]
+        },
+        {
+          "name": "Applied Physics",
+          "subdomains": [
+            "Semiconductors & Photonics",
+            "Medical Physics",
+            "Quantitative Modelling"
+          ]
+        }
+      ],
+      "starterProject": "Simulate projectile motion or a simple pendulum with air resistance in Python and plot the curve.",
+      "dos": [
+        "Master calculus and vectors—mathematics is the language of physics.",
+        "Explore IISERs, IISc, IIST, and olympiad/KVPY-style conceptual problems."
+      ],
+      "donts": [
+        "Do not rely on plugging numbers into memorised formulas without deriving why they hold.",
+        "Do not ignore programming and lab instrumentation."
+      ]
+    },
+    "career-19": {
+      "careerId": "career-19",
+      "title": "Environmental researcher",
+      "field": "Pure Sciences & Research",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Ecology, Earth Systems & Climate Science",
+        "Environmental Chemistry & Water/Air Testing",
+        "GIS Mapping & Remote Sensing",
+        "Environmental Law & Impact Assessment"
+      ],
+      "domains": [
+        {
+          "name": "Science & Tech",
+          "subdomains": [
+            "Climate & Atmospheric Science",
+            "GIS & Geospatial Analytics",
+            "Renewable Energy Systems"
+          ]
+        },
+        {
+          "name": "Policy & Consulting",
+          "subdomains": [
+            "ESG & Sustainability Advisory",
+            "EIA Consulting",
+            "Conservation & Forestry"
+          ]
+        }
+      ],
+      "starterProject": "Audit plastic/paper waste or water usage in your school/home for one week and propose a measurable reduction.",
+      "dos": [
+        "Combine field science with GIS mapping and data analysis.",
+        "Check CSIR/MoEFCC/renewable energy career tracks."
+      ],
+      "donts": [
+        "Do not view environmental work as activism alone—technical measurement and policy execution matter.",
+        "Do not ignore chemistry and statistics."
+      ]
+    },
+    "career-20": {
+      "careerId": "career-20",
+      "title": "Research assistant",
+      "field": "Pure Sciences & Research",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Scientific Method & Hypothesis Testing",
+        "Literature Review & Citation Ethics",
+        "Experimental/Survey Data Collection",
+        "Statistical Software & Technical Writing"
+      ],
+      "domains": [
+        {
+          "name": "Academic & Lab R&D",
+          "subdomains": [
+            "University Research Labs",
+            "CSIR / DRDO / ICMR Projects",
+            "Clinical Trials"
+          ]
+        },
+        {
+          "name": "Industry R&D",
+          "subdomains": [
+            "R&D Testing Labs",
+            "Think Tanks",
+            "EdTech / Scientific Publishing"
+          ]
+        }
+      ],
+      "starterProject": "Read one open-access science paper and summarise its question, method, result, and limitations in 1 page.",
+      "dos": [
+        "Keep meticulous lab/field notebooks and learn basic R/Python/Excel.",
+        "Reach out politely to college faculty for summer assisting roles."
+      ],
+      "donts": [
+        "Do not ignore reproducibility or data integrity.",
+        "Do not treat assisting as dead-end—use it to launch M.Sc./PhD or R&D careers."
+      ]
+    },
+    "career-21": {
+      "careerId": "career-21",
+      "title": "Historian",
+      "field": "Arts & Humanities",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Primary vs Secondary Source Evaluation",
+        "Chronology, Causation & Historiography",
+        "Archival Research & Material Culture",
+        "Structured Academic Writing"
+      ],
+      "domains": [
+        {
+          "name": "Research & Academia",
+          "subdomains": [
+            "Ancient/Medieval/Modern History",
+            "Archaeology & Epigraphy",
+            "Oral History"
+          ]
+        },
+        {
+          "name": "Public & Heritage",
+          "subdomains": [
+            "Museum Curation & Archives",
+            "Heritage Conservation",
+            "Civil Services / Policy"
+          ]
+        }
+      ],
+      "starterProject": "Compare how two different historical sources describe the same event and list what evidence each uses.",
+      "dos": [
+        "Read widely across primary documents and build strong critical writing.",
+        "Pair History with languages, GIS, or archival skills for museum/heritage roles."
+      ],
+      "donts": [
+        "Do not treat history as memorising dates—it is evidence-based interpretation.",
+        "Do not ignore digital archiving and foreign/classical language skills."
+      ]
+    },
+    "career-22": {
+      "careerId": "career-22",
+      "title": "Journalist",
+      "field": "Arts & Humanities",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Fact-Checking & Source Verification",
+        "Clear, Concise Inverted-Pyramid Writing",
+        "Media Law, Ethics & Defamation Basics",
+        "Audio/Video & Data Journalism"
+      ],
+      "domains": [
+        {
+          "name": "Reporting & Editorial",
+          "subdomains": [
+            "Investigative & Policy Reporting",
+            "Business & Tech Journalism",
+            "Science & Health Reporting"
+          ]
+        },
+        {
+          "name": "Digital & Broadcast",
+          "subdomains": [
+            "Data Journalism",
+            "Podcast/Video Storytelling",
+            "Editorial Production"
+          ]
+        }
+      ],
+      "starterProject": "Interview 2 people about a local school or civic issue and write a balanced, fact-checked 400-word story.",
+      "dos": [
+        "Read reputable newspapers daily and practise tight, jargon-free writing.",
+        "Learn basic data charts and audio/video editing alongside reporting."
+      ],
+      "donts": [
+        "Never publish unverified claims or copy content without attribution.",
+        "Do not confuse opinionated social-media posts with journalism."
+      ]
+    },
+    "career-23": {
+      "careerId": "career-23",
+      "title": "Teacher",
+      "field": "Arts & Humanities",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Deep Mastery of Your Teaching Subject",
+        "Pedagogy & Learning Psychology",
+        "Assessment Design & Constructive Feedback",
+        "Inclusive Classroom Communication"
+      ],
+      "domains": [
+        {
+          "name": "School Education",
+          "subdomains": [
+            "Foundational / Primary",
+            "Secondary & Senior Secondary (TGT/PGT)",
+            "Special Education"
+          ]
+        },
+        {
+          "name": "Higher Ed & EdTech",
+          "subdomains": [
+            "University / College Faculty",
+            "Curriculum & Instructional Design",
+            "Academic Counselling"
+          ]
+        }
+      ],
+      "starterProject": "Teach a tricky 15-minute concept to a younger student using two different examples and check what clicked.",
+      "dos": [
+        "Explore the 4-year ITEP (Integrated Teacher Education Programme) right after Class 12.",
+        "Build patience, clarity, and digital teaching skills."
+      ],
+      "donts": [
+        "Do not skip NCTE-recognised credentials (B.Ed./ITEP + CTET/TET) if aiming for regular school roles.",
+        "Do not teach by rote—model curiosity."
+      ]
+    },
+    "career-24": {
+      "careerId": "career-24",
+      "title": "Social researcher",
+      "field": "Arts & Humanities",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Qualitative Interviews & Ethnography",
+        "Quantitative Survey Design & Sampling",
+        "Social Theory & Public Institutions",
+        "Statistical Analysis & Policy Reporting"
+      ],
+      "domains": [
+        {
+          "name": "Development & Policy",
+          "subdomains": [
+            "Education & Livelihood Research",
+            "Urban & Rural Development",
+            "Monitoring & Evaluation (M&E)"
+          ]
+        },
+        {
+          "name": "Industry & UX",
+          "subdomains": [
+            "Consumer & Market Research",
+            "UX Research",
+            "CSR Impact Assessment"
+          ]
+        }
+      ],
+      "starterProject": "Run a 15-person neutral survey on student study habits and present the findings without bias.",
+      "dos": [
+        "Combine Sociology/Psychology with strong Statistics and Excel/R skills.",
+        "Look at TISS, JNU, DU, and development-sector fellowships."
+      ],
+      "donts": [
+        "Do not write leading survey questions.",
+        "Do not overlook quantitative skills—M&E roles require data fluency."
+      ]
+    },
+    "career-25": {
+      "careerId": "career-25",
+      "title": "Writer",
+      "field": "Arts & Humanities",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Structure, Voice & Audience Awareness",
+        "Deep Reading Across Genres",
+        "Editing, Rewriting & Fact Accuracy",
+        "Research & Storytelling Craft"
+      ],
+      "domains": [
+        {
+          "name": "Creative & Media",
+          "subdomains": [
+            "Fiction & Non-Fiction Authorship",
+            "Screenwriting & Dialogue",
+            "Children’s & Educational Publishing"
+          ]
+        },
+        {
+          "name": "Industry & Tech",
+          "subdomains": [
+            "Technical & UX Writing",
+            "Content Strategy & Copywriting",
+            "Editorial & Translation"
+          ]
+        }
+      ],
+      "starterProject": "Write and self-edit three short pieces in different formats (an essay, a dialogue scene, and a how-to guide).",
+      "dos": [
+        "Read voraciously and treat editing/rewriting as half the craft.",
+        "Pair writing with a domain (tech, UX, law, science) for steady income options."
+      ],
+      "donts": [
+        "Do not wait for inspiration—build a daily writing habit.",
+        "Do not ignore grammar, clarity, and deadlines."
+      ]
+    },
+    "career-26": {
+      "careerId": "career-26",
+      "title": "Advocate",
+      "field": "Law",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Constitutional Law & Fundamental Rights",
+        "Legal Reasoning, Contracts & Torts",
+        "Statutory Interpretation & Case Briefing",
+        "Persuasive Oral Advocacy & Legal Writing"
+      ],
+      "domains": [
+        {
+          "name": "Litigation & Judiciary",
+          "subdomains": [
+            "Trial & High Court Advocacy",
+            "Constitutional & Public Interest Law",
+            "Judicial Services (PCS-J)"
+          ]
+        },
+        {
+          "name": "Corporate & Advisory",
+          "subdomains": [
+            "Mergers, Tech & IP Law",
+            "Arbitration & Mediation",
+            "In-House Counsel"
+          ]
+        }
+      ],
+      "starterProject": "Read a Supreme Court judgment summary and write out the issue, arguments on both sides, and final reasoning.",
+      "dos": [
+        "Focus on reading speed, logical reasoning, and current legal affairs for CLAT/AILET.",
+        "Do internships across trial courts, NGOs, and law firms during LL.B."
+      ],
+      "donts": [
+        "Do not expect instant high income in independent litigation—early years require mentorship and patience.",
+        "Do not skip AIBE after LL.B. if you want to practise."
+      ]
+    },
+    "career-27": {
+      "careerId": "career-27",
+      "title": "Legal researcher",
+      "field": "Law",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Jurisprudence & Comparative Law",
+        "Legal Databases (SCC Online, Manupatra)",
+        "Policy Analysis & Legislative Drafting",
+        "Rigorous Academic Citation"
+      ],
+      "domains": [
+        {
+          "name": "Think Tanks & Policy",
+          "subdomains": [
+            "Legislative & Parliamentary Research (LAMP)",
+            "Tech, AI & Privacy Policy",
+            "Human Rights Research"
+          ]
+        },
+        {
+          "name": "Courts & Academia",
+          "subdomains": [
+            "Judicial Clerkships (SC/HC)",
+            "Law Teaching (LL.M. + NET)",
+            "Legal Publishing"
+          ]
+        }
+      ],
+      "starterProject": "Pick one school or digital rule and write a 1-page analysis of its benefits, loopholes, and fairer alternatives.",
+      "dos": [
+        "Aim for judicial clerkships and law-review writing during LL.B.",
+        "Develop precision in reading complex statutes and judgments."
+      ],
+      "donts": [
+        "Do not rely on surface summaries—read original judgments and bills.",
+        "Do not neglect clear, plain-language policy writing."
+      ]
+    },
+    "career-28": {
+      "careerId": "career-28",
+      "title": "Corporate legal assistant",
+      "field": "Law",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Contract Law & Commercial Agreements",
+        "Company Law & SEBI/ROC Compliance",
+        "Due Diligence & Legal Documentation",
+        "Precision Proofreading & Confidentiality"
+      ],
+      "domains": [
+        {
+          "name": "Corporate Governance",
+          "subdomains": [
+            "Company Secretary (CS)",
+            "Contract Management (CLM)",
+            "Board & Regulatory Filings"
+          ]
+        },
+        {
+          "name": "Legal Operations",
+          "subdomains": [
+            "IP & Trademark Filings",
+            "Compliance & Risk Operations",
+            "Paralegal Support"
+          ]
+        }
+      ],
+      "starterProject": "Read the terms of a simple service agreement (like a library or app) and list the key obligations on both sides.",
+      "dos": [
+        "Consider combining B.Com/BBA with Company Secretary (CS) or a 3-year/5-year LL.B.",
+        "Build spotless attention to detail and deadline tracking."
+      ],
+      "donts": [
+        "Do not sign off on documents without double-checking dates, names, and clauses.",
+        "Do not overlook legal-tech tools."
+      ]
+    },
+    "career-29": {
+      "careerId": "career-29",
+      "title": "Public prosecutor",
+      "field": "Law",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Criminal Procedure (BNSS), Penal Code (BNS) & Evidence (BSA)",
+        "Forensic Evidence Evaluation",
+        "Courtroom Examination & Ethics",
+        "Burden of Proof & Fair Trial Standards"
+      ],
+      "domains": [
+        {
+          "name": "Public Prosecution",
+          "subdomains": [
+            "Assistant Public Prosecutor (APP)",
+            "Special Public Prosecutor",
+            "State Legal Services"
+          ]
+        },
+        {
+          "name": "Criminal Law & Judiciary",
+          "subdomains": [
+            "Criminal Defence Advocacy",
+            "Judicial Magistrate / Civil Judge",
+            "Cybercrime Prosecution"
+          ]
+        }
+      ],
+      "starterProject": "Follow how courts evaluate digital or forensic evidence in a publicly reported case summary.",
+      "dos": [
+        "Gain courtroom experience immediately after LL.B. to prepare for State APP/Judicial exams.",
+        "Prioritise fairness and evidentiary rigour."
+      ],
+      "donts": [
+        "Do not confuse dramatic TV trials with real criminal procedure.",
+        "Do not ignore new Indian criminal law codes (BNS/BNSS/BSA)."
+      ]
+    },
+    "career-30": {
+      "careerId": "career-30",
+      "title": "Policy officer",
+      "field": "Law",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Public Economics & Cost-Benefit Analysis",
+        "Constitutional Governance & Federalism",
+        "Policy Evaluation & Stakeholder Mapping",
+        "Data-Backed Policy Brief Writing"
+      ],
+      "domains": [
+        {
+          "name": "Government & Multilateral",
+          "subdomains": [
+            "NITI Aayog / State Advisory",
+            "UN / World Bank Programmes",
+            "Urban & Climate Policy"
+          ]
+        },
+        {
+          "name": "Think Tanks & Corporate",
+          "subdomains": [
+            "Public Affairs & Regulatory Policy",
+            "Tech & AI Governance",
+            "Social Impact Consulting"
+          ]
+        }
+      ],
+      "starterProject": "Write a 1-page brief proposing one measurable fix for local traffic, waste, or school library access.",
+      "dos": [
+        "Combine Economics/Law/Political Science with quantitative data skills.",
+        "Apply for fellowships (LAMP, Gandhi Fellowship, state CM fellowships) after graduation."
+      ],
+      "donts": [
+        "Do not propose policies without checking budget and implementation feasibility.",
+        "Do not ignore field realities outside big cities."
+      ]
+    },
+    "career-31": {
+      "careerId": "career-31",
+      "title": "Graphic designer",
+      "field": "Design & Creative",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Typography, Grid Systems & Visual Hierarchy",
+        "Colour Theory & Composition",
+        "Brand Identity & Print/Digital Production",
+        "Design Tools (Figma, Illustrator, Photoshop)"
+      ],
+      "domains": [
+        {
+          "name": "Brand & Print",
+          "subdomains": [
+            "Brand Identity Design",
+            "Packaging Design",
+            "Editorial & Publication Design"
+          ]
+        },
+        {
+          "name": "Digital & Motion",
+          "subdomains": [
+            "Digital Campaign Design",
+            "Motion Graphics",
+            "Design Systems"
+          ]
+        }
+      ],
+      "starterProject": "Redesign a school event poster using a clear 2-font system, strong contrast, and a clean grid.",
+      "dos": [
+        "Build a strong portfolio of 6–8 well-explained projects—not just pretty images.",
+        "Prepare drawing and visual-aptitude skills for UCEED/NID."
+      ],
+      "donts": [
+        "Do not copy templates blindly—understand typography and hierarchy.",
+        "Do not ignore client briefs and accessibility contrast."
+      ]
+    },
+    "career-32": {
+      "careerId": "career-32",
+      "title": "UX designer",
+      "field": "Design & Creative",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "User Research & Usability Testing",
+        "Information Architecture & User Flows",
+        "Wireframing, Prototyping & Figma",
+        "Accessibility (WCAG) & Interaction Design"
+      ],
+      "domains": [
+        {
+          "name": "Product & Interaction",
+          "subdomains": [
+            "Mobile & Web Product Design",
+            "Design Systems",
+            "Service Design"
+          ]
+        },
+        {
+          "name": "Research & Strategy",
+          "subdomains": [
+            "UX Research",
+            "UX Writing & Content Design",
+            "Accessibility Specialist"
+          ]
+        }
+      ],
+      "starterProject": "Pick one confusing screen in an app you use, interview 3 classmates using it, and sketch a clearer redesign.",
+      "dos": [
+        "Focus on solving user confusion and documenting your research process in case studies.",
+        "Learn basic HTML/CSS so you collaborate smoothly with engineers."
+      ],
+      "donts": [
+        "Do not treat UX as just making screens look glossy (UI).",
+        "Do not design without testing with real users."
+      ]
+    },
+    "career-33": {
+      "careerId": "career-33",
+      "title": "Animator",
+      "field": "Design & Creative",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "12 Principles of Animation (timing, squash & stretch)",
+        "Perspective, Anatomy & Storyboarding",
+        "2D/3D Pipelines (Blender, Maya, After Effects)",
+        "Visual Storytelling & Sound Timing"
+      ],
+      "domains": [
+        {
+          "name": "Entertainment & Film",
+          "subdomains": [
+            "2D Character Animation",
+            "3D Animation & Rigging",
+            "VFX & Compositing"
+          ]
+        },
+        {
+          "name": "Games & Digital",
+          "subdomains": [
+            "Game Animation",
+            "Motion Design",
+            "Educational / Explainer Animation"
+          ]
+        }
+      ],
+      "starterProject": "Create a 10-second bouncing-ball or walk-cycle animation (paper flipbook or free Blender/Krita).",
+      "dos": [
+        "Practise daily observational sketching and study real motion.",
+        "Build a tight 60-second demo reel showing your best work first."
+      ],
+      "donts": [
+        "Do not rely on software effects to hide weak drawing or timing.",
+        "Do not skip storytelling and acting basics."
+      ]
+    },
+    "career-34": {
+      "careerId": "career-34",
+      "title": "Product designer",
+      "field": "Design & Creative",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Ergonomics & Human-Centred Design",
+        "Materials, Manufacturing & Sustainability",
+        "Rapid Sketching, Clay/Cardboard Prototyping",
+        "3D CAD Modelling (Rhino, Fusion 360, SolidWorks)"
+      ],
+      "domains": [
+        {
+          "name": "Physical Products",
+          "subdomains": [
+            "Consumer Electronics & Hardware",
+            "Medical & Assistive Devices",
+            "Furniture & Sustainable Packaging"
+          ]
+        },
+        {
+          "name": "Mobility & Experience",
+          "subdomains": [
+            "Transportation & EV Design",
+            "Toy & Educational Design",
+            "CMF (Colour, Material, Finish)"
+          ]
+        }
+      ],
+      "starterProject": "Sketch 5 improvements to a school backpack or water bottle and build a cardboard mockup of the best one.",
+      "dos": [
+        "Pair creative sketching with basic physics, materials knowledge, and hands-on prototyping.",
+        "Prepare for UCEED and NID DAT early."
+      ],
+      "donts": [
+        "Do not design objects without thinking about how they are manufactured or repaired.",
+        "Do not skip user testing with physical mockups."
+      ]
+    },
+    "career-35": {
+      "careerId": "career-35",
+      "title": "Photographer",
+      "field": "Design & Creative",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Exposure Triangle (Aperture, Shutter, ISO)",
+        "Natural & Studio Lighting",
+        "Visual Composition & Storytelling",
+        "Photo Editing, Archiving & Ethics"
+      ],
+      "domains": [
+        {
+          "name": "Editorial & Documentary",
+          "subdomains": [
+            "Photojournalism",
+            "Documentary & Wildlife",
+            "Travel & Culture"
+          ]
+        },
+        {
+          "name": "Commercial & Digital",
+          "subdomains": [
+            "Product & Food Photography",
+            "Architectural Photography",
+            "Fashion & Portrait Studio"
+          ]
+        }
+      ],
+      "starterProject": "Shoot a cohesive 8-photo visual story on one everyday theme using only natural light and a phone/camera.",
+      "dos": [
+        "Develop your eye for light and story before buying expensive gear.",
+        "Learn basic business, licensing, and client communication."
+      ],
+      "donts": [
+        "Do not over-edit photos to fix poor framing or lighting.",
+        "Do not ignore consent and ethics when photographing people."
+      ]
+    },
+    "career-36": {
+      "careerId": "career-36",
+      "title": "Army officer",
+      "field": "Defence & Government Services",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Physical Endurance & Mental Toughness",
+        "Map Reading, Tactics & Terrain Awareness",
+        "Clear Briefing & Team Leadership Under Stress",
+        "Current Affairs & National Security"
+      ],
+      "domains": [
+        {
+          "name": "Combat Arms",
+          "subdomains": [
+            "Infantry",
+            "Armoured Corps",
+            "Mechanised Infantry"
+          ]
+        },
+        {
+          "name": "Combat Support & Services",
+          "subdomains": [
+            "Artillery & Engineers",
+            "Signals & Army Aviation",
+            "Logistics & Intelligence"
+          ]
+        }
+      ],
+      "starterProject": "Follow a structured 30-day running + bodyweight routine while reading 15 minutes of daily national/global news.",
+      "dos": [
+        "Apply for UPSC NDA (Class 12) or CDS/TES, and join NCC if available at school/college.",
+        "Be authentic and team-focused at SSB."
+      ],
+      "donts": [
+        "Do not memorise scripted SSB answers—assessors detect them.",
+        "Do not neglect academics; written NDA/CDS scores matter for merit."
+      ]
+    },
+    "career-37": {
+      "careerId": "career-37",
+      "title": "Air Force officer",
+      "field": "Defence & Government Services",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Physics (Aerodynamics, Mechanics) & Mathematics",
+        "Spatial Orientation & Quick Reaction",
+        "Precision Checklist Discipline",
+        "Aviation Weather & Navigation Basics"
+      ],
+      "domains": [
+        {
+          "name": "Flying Branch",
+          "subdomains": [
+            "Fighter Pilot",
+            "Transport Pilot",
+            "Helicopter Pilot"
+          ]
+        },
+        {
+          "name": "Ground & Technical",
+          "subdomains": [
+            "Aeronautical Engineering (Electronics/Mechanical)",
+            "Air Traffic Control & Administration",
+            "Meteorology & Logistics"
+          ]
+        }
+      ],
+      "starterProject": "Practise spatial rotation puzzles and strengthen Class 11–12 Physics (fluid dynamics & kinematics).",
+      "dos": [
+        "Keep Physics and Mathematics in Class 11–12—mandatory for IAF Flying and Technical branches.",
+        "Check official IAF vision and height/sitting-height medical criteria early."
+      ],
+      "donts": [
+        "Do not neglect eyesight care or physical fitness.",
+        "Do not overlook Ground Duty Technical/Non-Technical branches via AFCAT."
+      ]
+    },
+    "career-38": {
+      "careerId": "career-38",
+      "title": "Navy officer",
+      "field": "Defence & Government Services",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Physics, Chemistry & Mathematics (PCM)",
+        "Marine Engineering & Navigation Basics",
+        "Swimming, Water Confidence & Endurance",
+        "Teamwork in Confined Environments"
+      ],
+      "domains": [
+        {
+          "name": "Executive & Aviation",
+          "subdomains": [
+            "Surface Warfare & Navigation",
+            "Submarine Arm",
+            "Naval Aviation"
+          ]
+        },
+        {
+          "name": "Technical & Support",
+          "subdomains": [
+            "Marine & Electrical Engineering",
+            "Naval Architecture",
+            "Logistics & Education"
+          ]
+        }
+      ],
+      "starterProject": "Learn confident swimming/water safety and review how buoyancy and radar/sonar work.",
+      "dos": [
+        "Keep PCM in Class 11–12 for NDA Navy and the 10+2 B.Tech Cadet Entry (via JEE Main).",
+        "Verify official Join Indian Navy medical standards."
+      ],
+      "donts": [
+        "Do not skip JEE Main if targeting the 10+2 Navy B.Tech Cadet Entry.",
+        "Do not underestimate long sea-deployment adaptability."
+      ]
+    },
+    "career-39": {
+      "careerId": "career-39",
+      "title": "Civil services officer",
+      "field": "Defence & Government Services",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Indian Polity, Constitution & Governance",
+        "Modern History, Geography & Economy",
+        "Ethics, Integrity & Case-Study Decision-Making",
+        "Precise Analytical Essay & Answer Writing"
+      ],
+      "domains": [
+        {
+          "name": "All-India Services",
+          "subdomains": [
+            "IAS (Administration & Policy)",
+            "IPS (Policing & Internal Security)",
+            "IFoS (Forest & Environment)"
+          ]
+        },
+        {
+          "name": "Central & State Services",
+          "subdomains": [
+            "IFS (Foreign Service)",
+            "IRS (Revenue/Customs)",
+            "State Civil Services (PCS)"
+          ]
+        }
+      ],
+      "starterProject": "Read one balanced newspaper editorial daily and write a 150-word neutral summary presenting both sides.",
+      "dos": [
+        "Build a strong undergraduate degree first—any stream is eligible for UPSC CSE.",
+        "Master NCERTs (Class 6–12) and practise timed answer writing."
+      ],
+      "donts": [
+        "Do not hoard 20 books per subject; revise limited standard sources deeply.",
+        "Do not isolate yourself for years without a parallel career plan."
+      ]
+    },
+    "career-40": {
+      "careerId": "career-40",
+      "title": "Emergency response officer",
+      "field": "Defence & Government Services",
+      "sectionId": "army-civil",
+      "coreConcepts": [
+        "Fire Chemistry, Hydraulics & Building Safety",
+        "Disaster Risk Reduction & Incident Command",
+        "First Aid, Trauma Triage & Rescue Gear",
+        "Calm Leadership in High-Stress Emergencies"
+      ],
+      "domains": [
+        {
+          "name": "Fire & Industrial Safety",
+          "subdomains": [
+            "Municipal Fire Officer",
+            "Industrial / Oil & Gas Safety (PSU)",
+            "Fire Engineering Design"
+          ]
+        },
+        {
+          "name": "Disaster & Civil Defence",
+          "subdomains": [
+            "NDRF / SDRF Operations",
+            "Disaster Management Planning",
+            "Airport Rescue & Firefighting"
+          ]
+        }
+      ],
+      "starterProject": "Map the emergency exits, fire extinguishers, and assembly points in your school or apartment building.",
+      "dos": [
+        "Check NFSC Nagpur (via JEE Main/entrance) and state fire-service recruitment rules.",
+        "Build high physical fitness and certified first-aid skills."
+      ],
+      "donts": [
+        "Do not take safety engineering lightly—industrial safety carries legal responsibility.",
+        "Do not skip verifying physical/medical standards."
+      ]
+    },
+    "career-41": {
+      "careerId": "career-41",
+      "title": "Electrician",
+      "field": "Vocational & Skill Courses",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Ohm’s Law, AC/DC Circuits & Three-Phase Power",
+        "Wiring Diagrams, Earthing & Circuit Breakers",
+        "Motor Controls, Inverters & Solar PV Basics",
+        "Strict Electrical Safety & Lockout/Tagout"
+      ],
+      "domains": [
+        {
+          "name": "Building & Industrial",
+          "subdomains": [
+            "Residential & Commercial Wiring",
+            "Industrial Switchgear & PLC Maintenance",
+            "Substation Technician"
+          ]
+        },
+        {
+          "name": "Clean Energy & Smart Tech",
+          "subdomains": [
+            "Solar Rooftop Installation",
+            "EV Charging Infrastructure",
+            "Smart Home Automation"
+          ]
+        }
+      ],
+      "starterProject": "Draw a safe, labelled circuit diagram of a 2-way staircase switch or solar-battery setup.",
+      "dos": [
+        "Earn NCVT ITI or Polytechnic Diploma credentials and pursue a paid apprenticeship (NAPS).",
+        "Treat safety gear and earthing rules as non-negotiable."
+      ],
+      "donts": [
+        "Never work on live circuits without proper training, tools, and insulation.",
+        "Do not stop at basic wiring—upskill in solar PV and industrial PLCs."
+      ]
+    },
+    "career-42": {
+      "careerId": "career-42",
+      "title": "Automotive technician",
+      "field": "Vocational & Skill Courses",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Internal Combustion Engines & Transmissions",
+        "EV Battery Packs, Motors & Power Electronics",
+        "OBD-II Computer Diagnostics & Sensors",
+        "Braking, Suspension & Workshop Safety"
+      ],
+      "domains": [
+        {
+          "name": "Service & Diagnostics",
+          "subdomains": [
+            "Dealership Master Technician",
+            "OBD/ECU Electronics Specialist",
+            "Fleet Maintenance"
+          ]
+        },
+        {
+          "name": "Electric Mobility",
+          "subdomains": [
+            "EV Battery & Drivetrain Technician",
+            "Motorsport / Custom Fabrication",
+            "Service Workshop Owner"
+          ]
+        }
+      ],
+      "starterProject": "Learn how a hybrid/EV regenerative braking system works and inspect basic tyre/fluid safety checks.",
+      "dos": [
+        "Combine mechanical repair skills with EV high-voltage safety and electronic diagnostics.",
+        "Explore ASDC-certified and OEM dealership apprenticeships."
+      ],
+      "donts": [
+        "Do not ignore EV electronics—future workshops are software-driven.",
+        "Never touch high-voltage EV orange cables without insulated training."
+      ]
+    },
+    "career-43": {
+      "careerId": "career-43",
+      "title": "Welder",
+      "field": "Vocational & Skill Courses",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Arc, MIG, TIG & Gas Welding Processes",
+        "Metallurgy & Heat Distortion Control",
+        "Blueprint Symbols, Tolerances & Measurement",
+        "Eye/Respiratory PPE & Workshop Safety"
+      ],
+      "domains": [
+        {
+          "name": "Industrial & Infrastructure",
+          "subdomains": [
+            "Structural Steel Fabrication",
+            "Pipeline & Boiler Welding",
+            "Shipbuilding & Offshore"
+          ]
+        },
+        {
+          "name": "Precision & Automation",
+          "subdomains": [
+            "Aerospace / Precision TIG",
+            "Robotic Welding Operator",
+            "NDT Weld Inspection"
+          ]
+        }
+      ],
+      "starterProject": "Practise reading basic engineering drawing symbols and measuring accurately with a vernier calliper.",
+      "dos": [
+        "Aim for certified TIG/6G pipeline or NDT inspection credentials—they pay significantly higher globally.",
+        "Always wear proper auto-darkening helmets and PPE."
+      ],
+      "donts": [
+        "Never weld without proper eye/skin protection or ventilation.",
+        "Do not stop learning after basic arc welding—specialise in precision/inspection."
+      ]
+    },
+    "career-44": {
+      "careerId": "career-44",
+      "title": "Chef",
+      "field": "Vocational & Skill Courses",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Knife Skills, Heat Control & Cooking Science",
+        "Food Safety, Hygiene & Allergen Control (FSSAI)",
+        "Menu Costing, Inventory & Kitchen Timing",
+        "Regional, Bakery & International Cuisines"
+      ],
+      "domains": [
+        {
+          "name": "Culinary & Hospitality",
+          "subdomains": [
+            "Executive / Sous Chef (Hotels)",
+            "Bakery & Patisserie",
+            "Catering & Institutional Kitchens"
+          ]
+        },
+        {
+          "name": "Food Business & Media",
+          "subdomains": [
+            "Cloud Kitchen / Restaurant Founder",
+            "Food Styling & Recipe R&D",
+            "Nutrition & Wellness Menus"
+          ]
+        }
+      ],
+      "starterProject": "Plan, budget, and cook a complete 3-item meal for your family while keeping prep and cleanup timed.",
+      "dos": [
+        "Look into NCHMCT IHM programmes or culinary diplomas with real kitchen apprenticeships.",
+        "Build physical stamina and calm teamwork during rush hours."
+      ],
+      "donts": [
+        "Do not romanticise TV cooking shows—commercial kitchens involve long standing hours and strict hygiene.",
+        "Do not ignore food costing and waste control."
+      ]
+    },
+    "career-45": {
+      "careerId": "career-45",
+      "title": "Healthcare technician",
+      "field": "Vocational & Skill Courses",
+      "sectionId": "science-tech",
+      "coreConcepts": [
+        "Basic Human Anatomy & Sterilisation",
+        "Medical Equipment Operation & Calibration",
+        "Infection Control & Biomedical Waste Rules",
+        "Patient Empathy & Calm Assistance"
+      ],
+      "domains": [
+        {
+          "name": "Hospital Technology",
+          "subdomains": [
+            "Operation Theatre (OT) Technician",
+            "Radiology & Imaging Technician",
+            "Dialysis & ICU Equipment Tech"
+          ]
+        },
+        {
+          "name": "Emergency & Support",
+          "subdomains": [
+            "Emergency Medical Technician (EMT)",
+            "Optometry / Dental Assistant",
+            "Biomedical Equipment Maintenance"
+          ]
+        }
+      ],
+      "starterProject": "Learn how hospitals colour-code biomedical waste bins and why equipment calibration matters.",
+      "dos": [
+        "Choose recognised NSQF / state allied-health diplomas or B.Sc. programmes.",
+        "Maintain strict hygiene and calm focus in clinical settings."
+      ],
+      "donts": [
+        "Do not enrol in unrecognised local coaching centres promising hospital jobs.",
+        "Do not ignore patient privacy and safety protocols."
+      ]
+    },
+    "career-46": {
+      "careerId": "career-46",
+      "title": "Chartered Accountant (CA)",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Financial Accounting & Ind AS Standards",
+        "Direct & Indirect Taxation (Income Tax, GST)",
+        "Statutory Auditing & Assurance",
+        "Corporate & Allied Laws + Financial Management"
+      ],
+      "domains": [
+        {
+          "name": "Practice & Advisory",
+          "subdomains": [
+            "Statutory & Tax Audit",
+            "GST & International Tax",
+            "Forensic Accounting & Valuation"
+          ]
+        },
+        {
+          "name": "Corporate Leadership",
+          "subdomains": [
+            "CFO / Financial Controller",
+            "M&A Due Diligence",
+            "Internal Risk & Treasury"
+          ]
+        }
+      ],
+      "starterProject": "Download a public Indian company’s annual report and list 5 key numbers from its Profit & Loss and Balance Sheet.",
+      "dos": [
+        "Build deep conceptual clarity—CA exams test application, not rote memory.",
+        "Choose an articleship firm where you get hands-on audit and tax exposure."
+      ],
+      "donts": [
+        "Do not skip mock tests under strict 3-hour exam timing.",
+        "Do not neglect Excel, Tally/ERP, and clear client communication."
+      ]
+    },
+    "career-47": {
+      "careerId": "career-47",
+      "title": "Company Secretary (CS)",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Companies Act & Corporate Governance",
+        "SEBI Capital Market & Listing Regulations",
+        "Secretarial Audit & Board Compliance",
+        "Mergers, Insolvency (IBC) & Drafting"
+      ],
+      "domains": [
+        {
+          "name": "Corporate Governance",
+          "subdomains": [
+            "Board Secretary & Compliance Officer",
+            "SEBI & Stock Exchange Filings",
+            "FEMA & Foreign Investment Compliance"
+          ]
+        },
+        {
+          "name": "Advisory & Practice",
+          "subdomains": [
+            "Practising Company Secretary (PCS)",
+            "Insolvency Professional / NCLT Representation",
+            "ESG & Corporate Governance Audit"
+          ]
+        }
+      ],
+      "starterProject": "Look up a listed Indian company’s governance report and list what its Board committees (Audit, CSR) do.",
+      "dos": [
+        "Pair CS with an LL.B. or B.Com for an unbeatable corporate-law + governance profile.",
+        "Master precise legal drafting and regulatory timelines."
+      ],
+      "donts": [
+        "Do not treat company law as dry memorisation—understand why governance rules protect investors.",
+        "Do not miss regulatory filing deadlines in training."
+      ]
+    },
+    "career-48": {
+      "careerId": "career-48",
+      "title": "Cost & Management Accountant (CMA)",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Costing Methods & Variance Analysis",
+        "Budgeting, Break-Even & Pricing Strategy",
+        "Cost Audit & Management Information Systems",
+        "Strategic Performance & Operations Finance"
+      ],
+      "domains": [
+        {
+          "name": "Manufacturing & PSUs",
+          "subdomains": [
+            "Plant Cost Controller",
+            "PSU Finance & Cost Audit",
+            "Pricing & Margin Analytics"
+          ]
+        },
+        {
+          "name": "Corporate Strategy",
+          "subdomains": [
+            "Management Accounting (FP&A)",
+            "Supply Chain Costing",
+            "ERP / SAP FICO Consulting"
+          ]
+        }
+      ],
+      "starterProject": "Build a simple break-even calculator in a spreadsheet for a hypothetical school canteen item.",
+      "dos": [
+        "Focus on how cost data helps managers decide what to produce and how to price.",
+        "Learn ERP/SAP basics alongside ICMAI levels."
+      ],
+      "donts": [
+        "Do not confuse financial accounting (reporting the past) with cost/management accounting (guiding decisions).",
+        "Do not skip PSU and manufacturing internship opportunities."
+      ]
+    },
+    "career-49": {
+      "careerId": "career-49",
+      "title": "Investment Banker",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Financial Statement Modelling (3-Statement)",
+        "Valuation (DCF, Comparable Companies, Precedent Deals)",
+        "Capital Markets (IPO, Debt, Equity) & M&A",
+        "High-Stakes Pitching & Deal Execution"
+      ],
+      "domains": [
+        {
+          "name": "Deal Advisory",
+          "subdomains": [
+            "Mergers & Acquisitions (M&A)",
+            "Equity Capital Markets (IPO)",
+            "Debt & Restructuring Advisory"
+          ]
+        },
+        {
+          "name": "Markets & Buy-Side",
+          "subdomains": [
+            "Private Equity & Venture Capital",
+            "Institutional Sales & Trading",
+            "Corporate M&A / Strategy"
+          ]
+        }
+      ],
+      "starterProject": "Read about one recent Indian IPO or merger and write a 1-page summary of why the deal happened.",
+      "dos": [
+        "Target top undergrad colleges (SRCC, St. Stephen’s, SSCBS, IITs) + internships + MBA/CFA/CA.",
+        "Build elite Excel and accounting speed early."
+      ],
+      "donts": [
+        "Do not ignore work-life intensity—investment banking involves long hours and tight deal deadlines.",
+        "Do not skip networking and real finance internships."
+      ]
+    },
+    "career-50": {
+      "careerId": "career-50",
+      "title": "Actuary & Risk Analyst",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Probability Theory & Stochastic Processes",
+        "Financial Mathematics & Compound Interest",
+        "Survival Models & Life Contingencies",
+        "Statistical Programming (R, Python, Excel)"
+      ],
+      "domains": [
+        {
+          "name": "Insurance & Pensions",
+          "subdomains": [
+            "Life & Health Pricing",
+            "General Insurance Reserving",
+            "Pension & Employee Benefits"
+          ]
+        },
+        {
+          "name": "Enterprise & Finance Risk",
+          "subdomains": [
+            "Reinsurance & Catastrophe Modelling",
+            "Climate Risk Analytics",
+            "Banking Credit & Market Risk"
+          ]
+        }
+      ],
+      "starterProject": "Use probability to model a simple coin/dice game in Excel or Python and compare expected vs actual outcomes.",
+      "dos": [
+        "Keep Mathematics in Class 11–12—it is non-negotiable for actuarial science.",
+        "Start clearing initial IAI/IFoA papers during your undergraduate degree."
+      ],
+      "donts": [
+        "Do not underestimate the multi-year commitment of actuarial exams.",
+        "Do not neglect coding (R/Python)—modern actuaries code daily."
+      ]
+    },
+    "career-51": {
+      "careerId": "career-51",
+      "title": "Digital Marketing & Brand Strategist",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Consumer Psychology & Positioning",
+        "Performance Marketing (SEO, Paid Ads, Funnels)",
+        "Marketing Analytics (CAC, LTV, Conversion Rate)",
+        "Brand Storytelling & Content Strategy"
+      ],
+      "domains": [
+        {
+          "name": "Growth & Performance",
+          "subdomains": [
+            "SEO & Content Growth",
+            "Paid Media & E-Commerce (D2C)",
+            "CRM & Retention Marketing"
+          ]
+        },
+        {
+          "name": "Brand & Product",
+          "subdomains": [
+            "Brand Management (FMCG/Tech)",
+            "Product Marketing",
+            "Market Research & Insights"
+          ]
+        }
+      ],
+      "starterProject": "Write 3 different ad headlines for a school event and ask 10 classmates which one is clearest and why.",
+      "dos": [
+        "Combine creative storytelling with hard numbers (conversion rates, ROI).",
+        "Run small real campaigns for school clubs or student projects."
+      ],
+      "donts": [
+        "Do not confuse posting random reels with marketing strategy.",
+        "Do not ignore consumer research and unit economics."
+      ]
+    },
+    "career-52": {
+      "careerId": "career-52",
+      "title": "Banking & Insurance Officer",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Banking Operations, Credit & Risk Appraisal",
+        "Monetary Policy, RBI & Financial Regulation",
+        "Quantitative Aptitude & Data Interpretation",
+        "Customer Service & Financial Inclusion"
+      ],
+      "domains": [
+        {
+          "name": "Public & Regulatory Banking",
+          "subdomains": [
+            "RBI Grade B / SEBI / NABARD Officer",
+            "SBI / IBPS Probationary Officer (PO)",
+            "Public Sector Insurance (LIC AAO / NIACL)"
+          ]
+        },
+        {
+          "name": "Private & Wealth Banking",
+          "subdomains": [
+            "Credit & Corporate Banking",
+            "Wealth & Relationship Management",
+            "FinTech Compliance"
+          ]
+        }
+      ],
+      "starterProject": "Compare savings, FD, and loan interest rates of two Indian banks and explain how banks earn their spread.",
+      "dos": [
+        "Build speed and accuracy in Quantitative Aptitude, Reasoning, and English during college.",
+        "Follow RBI monetary policy and banking reforms regularly."
+      ],
+      "donts": [
+        "Do not wait until after graduation to start practising aptitude tests.",
+        "Do not ignore regulatory roles (RBI/SEBI/NABARD)—they offer top policy impact."
+      ]
+    },
+    "career-53": {
+      "careerId": "career-53",
+      "title": "Supply Chain & Logistics Manager",
+      "field": "Commerce & Finance",
+      "sectionId": "commerce-finance",
+      "coreConcepts": [
+        "Inventory Control & Demand Forecasting",
+        "Procurement, Vendor Negotiation & Quality",
+        "Warehousing, Fleet Routing & Cold Chain",
+        "Global Trade, Customs & ERP Systems"
+      ],
+      "domains": [
+        {
+          "name": "E-Commerce & Retail",
+          "subdomains": [
+            "Fulfilment & Last-Mile Delivery",
+            "Quick-Commerce Inventory Ops",
+            "Demand Planning"
+          ]
+        },
+        {
+          "name": "Manufacturing & Global Trade",
+          "subdomains": [
+            "Strategic Sourcing & Procurement",
+            "Port, Freight & Export-Import Ops",
+            "Lean & Six Sigma Operations"
+          ]
+        }
+      ],
+      "starterProject": "Track inventory of 10 household items for 2 weeks and find the reorder point so nothing runs out.",
+      "dos": [
+        "Combine business negotiation skills with data/Excel optimisation.",
+        "Look into IIM Mumbai (formerly NITIE) and major e-commerce/manufacturing internships."
+      ],
+      "donts": [
+        "Do not think of logistics as just trucks—it is high-tech data optimisation and global trade.",
+        "Do not neglect hands-on warehouse/plant visits."
+      ]
+    },
+    "career-54": {
+      "careerId": "career-54",
+      "title": "Dentist (BDS / MDS)",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Dental Anatomy, Histology & Oral Pathology",
+        "Conservative Dentistry & Endodontics",
+        "Prosthodontics, Orthodontics & Oral Surgery",
+        "Sterilisation, Fine Motor Precision & Patient Comfort"
+      ],
+      "domains": [
+        {
+          "name": "Clinical Specialisations",
+          "subdomains": [
+            "Orthodontics & Aligners",
+            "Endodontics (Root Canal)",
+            "Oral & Maxillofacial Surgery"
+          ]
+        },
+        {
+          "name": "Practice & Public Health",
+          "subdomains": [
+            "Independent Dental Clinic",
+            "Cosmetic & Implant Dentistry",
+            "Public Health Dentistry"
+          ]
+        }
+      ],
+      "starterProject": "Sketch a labelled diagram of human teeth types and learn how preventive oral hygiene avoids cavities.",
+      "dos": [
+        "Build steady fine-motor precision alongside strong NCERT Biology/Chemistry.",
+        "Check Dental Council of India (DCI) recognition before choosing a college."
+      ],
+      "donts": [
+        "Do not open a clinic without strong clinical mentorship or MDS skills in competitive cities.",
+        "Do not ignore infection control and patient anxiety management."
+      ]
+    },
+    "career-55": {
+      "careerId": "career-55",
+      "title": "Pharmacist & Clinical Pharmacologist",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Pharmacology & Drug Mechanisms",
+        "Pharmaceutical Chemistry & Formulation",
+        "Clinical Trials, Pharmacovigilance & Regulatory Affairs",
+        "Dosage Calculations & Quality Assurance"
+      ],
+      "domains": [
+        {
+          "name": "Pharma R&D & Industry",
+          "subdomains": [
+            "Drug Discovery & Formulation",
+            "Regulatory Affairs & QA",
+            "Pharmacovigilance (Drug Safety)"
+          ]
+        },
+        {
+          "name": "Clinical & Hospital Care",
+          "subdomains": [
+            "Clinical Pharmacist (Pharm.D)",
+            "Hospital Pharmacy Management",
+            "Community Pharmacy Entrepreneurship"
+          ]
+        }
+      ],
+      "starterProject": "Read the active-ingredient and dosage-warning label on 3 common over-the-counter medicines and note how they differ.",
+      "dos": [
+        "Target NIPER / ICT Mumbai / top PCI-approved universities via GPAT or state CETs.",
+        "Pair Chemistry mastery with data/regulatory skills."
+      ],
+      "donts": [
+        "Do not assume pharmacy is only running a retail medical shop—R&D, trials, and regulatory roles are huge.",
+        "Do not skip checking PCI college approval."
+      ]
+    },
+    "career-56": {
+      "careerId": "career-56",
+      "title": "Ayurvedic / Homeopathic Doctor (BAMS / BHMS)",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Human Anatomy, Physiology & Diagnostics",
+        "Classical Ayurvedic / Homeopathic Therapeutics",
+        "Clinical Case-Taking & Preventive Lifestyle Care",
+        "Botanical/Pharmacognosy & Safety Standards"
+      ],
+      "domains": [
+        {
+          "name": "Clinical Practice",
+          "subdomains": [
+            "Integrative Wellness Clinics",
+            "Panchakarma & Chronic Care",
+            "Government AYUSH Medical Officer"
+          ]
+        },
+        {
+          "name": "Research & Wellness Industry",
+          "subdomains": [
+            "Herbal / Nutraceutical R&D",
+            "Clinical Research (CCRAS/CCRH)",
+            "Hospital Wellness Centres"
+          ]
+        }
+      ],
+      "starterProject": "Compare how preventive lifestyle habits (sleep, diet, stress) are documented in modern health guidelines.",
+      "dos": [
+        "Choose established government or NCISM/NCH-recognised institutions with strong teaching hospitals.",
+        "Combine traditional training with modern diagnostic literacy."
+      ],
+      "donts": [
+        "Do not make unverified cure claims—practise ethically within regulatory scope.",
+        "Do not ignore modern anatomy and emergency triage basics."
+      ]
+    },
+    "career-57": {
+      "careerId": "career-57",
+      "title": "Veterinary Doctor (BVSc & AH)",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Animal Anatomy, Physiology & Nutrition",
+        "Veterinary Surgery, Pathology & Zoonotic Diseases",
+        "Livestock Management & Dairy/Poultry Health",
+        "Calm Animal Handling & Diagnostics"
+      ],
+      "domains": [
+        {
+          "name": "Clinical & Companion Care",
+          "subdomains": [
+            "Small Animal / Pet Practice",
+            "Equine & Large Animal Medicine",
+            "Veterinary Surgery & Imaging"
+          ]
+        },
+        {
+          "name": "Public, Wildlife & Industry",
+          "subdomains": [
+            "Wildlife Conservation Vet",
+            "Govt Veterinary Officer / Remount Vet Corps",
+            "Animal Pharma & Nutrition R&D"
+          ]
+        }
+      ],
+      "starterProject": "Research two zoonotic diseases (like rabies or brucellosis) and how vaccination protects both animals and humans.",
+      "dos": [
+        "Build comfort handling both pets and farm animals safely.",
+        "Explore IVRI and top state veterinary universities via NEET-UG."
+      ],
+      "donts": [
+        "Do not choose vet science if you are uncomfortable with blood, surgery, or farm fieldwork.",
+        "Do not overlook high-growth urban pet care and wildlife roles."
+      ]
+    },
+    "career-58": {
+      "careerId": "career-58",
+      "title": "Clinical Psychologist & Counsellor",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Developmental, Cognitive & Abnormal Psychology",
+        "Psychometric Assessment & Research Statistics",
+        "Evidence-Based Therapies (CBT, Counselling Skills)",
+        "Confidentiality, Boundaries & Ethics"
+      ],
+      "domains": [
+        {
+          "name": "Clinical & Hospital",
+          "subdomains": [
+            "Clinical Psychologist (RCI Licensed)",
+            "Neuropsychology",
+            "Child & Adolescent Mental Health"
+          ]
+        },
+        {
+          "name": "Counselling & Organisational",
+          "subdomains": [
+            "School & Career Counsellor",
+            "Organisational / Workplace Wellbeing",
+            "Rehabilitation & Addiction Support"
+          ]
+        }
+      ],
+      "starterProject": "Keep a 1-week reflection journal on study stress triggers and test one evidence-based habit (like sleep or Pomodoro breaks).",
+      "dos": [
+        "Verify Rehabilitation Council of India (RCI) recognition for clinical psychology programmes.",
+        "Build strong research statistics and empathetic listening skills."
+      ],
+      "donts": [
+        "Do not diagnose friends or family—clinical diagnosis requires licensed training.",
+        "Do not skip postgraduate specialisation; a bachelor’s alone is not enough to practise clinically."
+      ]
+    },
+    "career-59": {
+      "careerId": "career-59",
+      "title": "Nutritionist & Clinical Dietitian",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Human Metabolism & Macronutrient/Micronutrient Science",
+        "Medical Nutrition Therapy (Diabetes, Renal, Cardiac)",
+        "Food Safety, Labelling & Gut Health",
+        "Practical Habit Coaching & Cultural Meal Planning"
+      ],
+      "domains": [
+        {
+          "name": "Clinical & Sports",
+          "subdomains": [
+            "Hospital Clinical Dietitian (RD)",
+            "Sports & Athlete Nutrition",
+            "Paediatric & Maternal Nutrition"
+          ]
+        },
+        {
+          "name": "Public Health & Industry",
+          "subdomains": [
+            "Public Health Nutrition (ICDS/NGOs)",
+            "Food R&D & Nutraceuticals",
+            "Corporate Wellness Coaching"
+          ]
+        }
+      ],
+      "starterProject": "Design a balanced, affordable 1-day Indian meal plan meeting protein and fibre needs using local seasonal foods.",
+      "dos": [
+        "Pursue a science-backed B.Sc./M.Sc. and the IDA Registered Dietitian (RD) credential.",
+        "Respect cultural food habits when coaching people."
+      ],
+      "donts": [
+        "Do not follow fad social-media diets without peer-reviewed evidence.",
+        "Do not prescribe supplements without medical collaboration."
+      ]
+    },
+    "career-60": {
+      "careerId": "career-60",
+      "title": "Optometrist & Vision Care Specialist",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Ocular Anatomy & Visual Optics",
+        "Clinical Refraction & Retinoscopy",
+        "Binocular Vision, Contact Lenses & Low-Vision Aids",
+        "Screening for Glaucoma, Cataract & Diabetic Retinopathy"
+      ],
+      "domains": [
+        {
+          "name": "Clinical Eye Care",
+          "subdomains": [
+            "Hospital Clinical Optometrist",
+            "Contact Lens & Myopia Control",
+            "Paediatric & Low-Vision Rehab"
+          ]
+        },
+        {
+          "name": "Practice & Industry",
+          "subdomains": [
+            "Independent Optical & Vision Clinic",
+            "Ophthalmic Diagnostics & MedTech",
+            "Vision Research"
+          ]
+        }
+      ],
+      "starterProject": "Learn how pinhole cameras and convex/concave lenses correct near- and far-sightedness.",
+      "dos": [
+        "Target reputed eye-hospital colleges (Sankara Nethralaya, LVPEI, AIIMS, Manipal) for rich clinical hours.",
+        "Combine optics precision with patient warmth."
+      ],
+      "donts": [
+        "Do not confuse a 4-year clinical B.Optom with basic retail eyewear sales.",
+        "Do not skip NCAHP-recognised degree accreditation."
+      ]
+    },
+    "career-61": {
+      "careerId": "career-61",
+      "title": "Biomedical Engineer",
+      "field": "Medical & Healthcare",
+      "sectionId": "medical-healthcare",
+      "coreConcepts": [
+        "Bioinstrumentation, Sensors & Signal Processing (ECG/EEG)",
+        "Human Physiology & Biomechanics",
+        "Medical Imaging (MRI, CT, Ultrasound) & Embedded Systems",
+        "Medical Device Safety & Regulatory Standards (ISO 13485)"
+      ],
+      "domains": [
+        {
+          "name": "MedTech R&D",
+          "subdomains": [
+            "Diagnostic & Wearable Devices",
+            "Prosthetics & Rehabilitation Robotics",
+            "Medical Imaging & AI"
+          ]
+        },
+        {
+          "name": "Hospital & Regulatory",
+          "subdomains": [
+            "Clinical / Hospital Equipment Engineer",
+            "Biomedical Quality & Compliance",
+            "MedTech Startups"
+          ]
+        }
+      ],
+      "starterProject": "Research how a wearable smartwatch measures heart rate (PPG optical sensor) and draw a block diagram.",
+      "dos": [
+        "Keep Mathematics and Physics strong—Biomedical Engineering is an engineering degree at its core.",
+        "Learn Python, embedded electronics, and physiology together."
+      ],
+      "donts": [
+        "Do not expect pure Biology alone to qualify for B.Tech Biomedical seats—check PCM rules.",
+        "Do not ignore regulatory/safety testing standards."
+      ]
+    }
+  }
+}
